@@ -2,46 +2,43 @@ import asyncio
 import json
 from pathlib import Path
 
-import httpx
-
-from connectors import ADAPTERS, Feed
-from health import Breaker
-from models import Employer, Session, SourceCheck
+from connectors import ADAPTERS
+from models import Employer, Session
 from policy import eligible
 from priority import priority
-from verify import check
+from verify import verify_locked
+from writers import writer
 
 
 async def activate(path):
     Path(path).parent.mkdir(exist_ok=True, parents=True)
-    breaker = Breaker()
-    rows = []
-    with Session() as db:
+    with writer(Session):
+        rows = await activate_locked(Session)
+        Path(path).write_text(json.dumps(rows, default=str, indent=2))
+
+
+async def activate_locked(session, transport=None, progress=None):
+    with session() as db:
         ids = [
             e.id
             for e in sorted(db.query(Employer), key=lambda x: -priority(x)["score"])
             if not e.enabled
             and eligible(e)
+            and e.business in ("video_games", "technology")
+            and not (e.industries or "").lower().startswith("mixed")
             and e.source in ADAPTERS
             and e.source != "hh"
             and e.identifier
             and e.verification != "unavailable"
             and e.name != "d3t"
         ]
-    async with httpx.AsyncClient(timeout=20) as client:
-        for eid in ids:
-            with Session.begin() as db:
-                e = db.get(Employer, eid)
-                row = await check(e, Feed(client, asyncio.Lock(), breaker), True)
-                rows.append(row)
-                db.add(
-                    SourceCheck(
-                        employer_id=eid,
-                        details=json.loads(json.dumps(row, default=str)),
-                    )
-                )
-                print(e.name, row["outcome"], row["count"], flush=True)
-            Path(path).write_text(json.dumps(rows, default=str, indent=2))
+    return await verify_locked(
+        session=session,
+        transport=transport,
+        targets=ids,
+        progress=progress,
+        activate=True,
+    )
 
 
 if __name__ == "__main__":

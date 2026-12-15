@@ -628,6 +628,11 @@ def manage(action):
                 "For backups, updates and shutdown, keep the downloaded folder of commands."
             )
         print("GameCareer", version(root), "is ready in", APP)
+        print(
+            "Look in Finder → Go → Home → Applications. This is your personal Applications folder."
+        )
+        if input("Reveal GameCareer.app in Finder? [y/N] ").strip().lower() == "y":
+            subprocess.run(["/usr/bin/open", "-R", str(APP)], check=True)
         if input("Open GameCareer in the browser? [Y/n] ").lower() != "n":
             manage("launch")
 

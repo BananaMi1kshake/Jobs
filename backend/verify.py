@@ -15,6 +15,7 @@ from discovery import discover, record
 from health import Breaker, diagnosis
 from models import Employer, Session, SourceCheck, now
 from policy import eligible
+from writers import writer
 
 
 async def check(e, feed, activate=False):
@@ -119,6 +120,19 @@ async def check(e, feed, activate=False):
 async def verify(
     scope="enabled", name=None, activate=False, session=Session, transport=None
 ):
+    with writer(session):
+        return await verify_locked(scope, name, activate, session, transport)
+
+
+async def verify_locked(
+    scope="enabled",
+    name=None,
+    activate=False,
+    session=Session,
+    transport=None,
+    progress=None,
+    targets=None,
+):
     query = select(Employer).order_by(Employer.id)
     if name:
         query = query.filter_by(name=name)
@@ -127,12 +141,24 @@ async def verify(
     elif scope == "leads":
         query = query.filter_by(verification="lead")
     with session() as db:
-        ids = [e.id for e in db.scalars(query)]
+        ids = (
+            targets
+            if targets is not None
+            else [
+                e.id
+                for e in db.scalars(query)
+                if not progress or (e.source != "hh" and eligible(e))
+            ]
+        )
+    if progress:
+        progress.plan(len(ids))
     if name and not ids:
         raise ValueError("Unknown employer")
     breaker = Breaker()
     lock = asyncio.Lock()
-    limit = asyncio.Semaphore(max(1, int(os.getenv("CONCURRENCY", "4"))))
+    limit = asyncio.Semaphore(
+        1 if targets is not None else max(1, int(os.getenv("CONCURRENCY", "4")))
+    )
     async with httpx.AsyncClient(
         timeout=float(os.getenv("TIMEOUT", "20")), transport=transport
     ) as client:
@@ -149,7 +175,22 @@ async def verify(
                             details=json.loads(json.dumps(result, default=str)),
                         )
                     )
-                    return result
+                if progress:
+                    status = (
+                        "skipped"
+                        if result["stage"] == "skipped"
+                        else "success"
+                        if result["format_valid"]
+                        else "failed"
+                    )
+                    progress.record(
+                        status,
+                        result.get("count") or 0,
+                        activated=activate
+                        and result["enabled"]
+                        and status == "success",
+                    )
+                return result
 
         return await asyncio.gather(*(one(i) for i in ids))
 

@@ -1,4 +1,7 @@
-GameCareer 2.7 • Mac quick start
+GameCareer 2.7.1 • Mac quick start
+
+Already on 2.7.0? Double-click Update GameCareer.command in your old folder.
+Accept the browser prompt. Your database stays in place.
 
 1. Unzip the package. Keep the folder together. No Git clone is needed.
 2. Double-click Install GameCareer.command. A Terminal window will guide you.
@@ -10,6 +13,10 @@ GameCareer 2.7 • Mac quick start
    You can also choose a previous career.db. Never paste a key into Terminal.
 4. Accept the launch prompt. Next time, open Finder, choose Go > Home,
    open Applications and double-click GameCareer.app. Drag it to your Dock.
+
+5. Choose Start first collection. Later, use Refresh due sources. Verification
+   is optional and does not import jobs. Wait for collection before editing.
+6. Use Reveal app in Finder to locate ~/Applications/GameCareer.app.
 
 The browser uses a private local service. The port may change after restart.
 Use the app to reopen it. Closing a tab leaves the service running.

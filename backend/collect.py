@@ -1,10 +1,8 @@
 import argparse
 import asyncio
-import fcntl
 import os
 import time
 from datetime import timedelta
-from pathlib import Path
 
 import httpx
 from sqlalchemy import select, update
@@ -15,6 +13,7 @@ from discovery import record
 from health import Breaker, diagnosis
 from models import Analysis, Employer, Result, Revision, Run, Session, Vacancy, now
 from policy import eligible
+from writers import writer
 
 
 def reconcile(db, e, source, jobs, run, stamp, grace, complete=True):
@@ -129,18 +128,19 @@ def selected(e, mode, source, employer, stamp):
 async def collect(
     session=Session, transport=None, clock=now, target_ids=None, **filters
 ):
-    with session() as db:
-        path = Path(db.get_bind().url.database or "career.db").resolve()
-    with await asyncio.to_thread(open, str(path) + ".lock", "a") as lock:
-        try:
-            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        except BlockingIOError as exc:
-            raise RuntimeError("A collection is already running") from exc
-        return await _run(session, transport, clock, target_ids, **filters)
+    with writer(session):
+        return await collect_locked(session, transport, clock, target_ids, **filters)
 
 
-async def _run(
-    session, transport, clock, target_ids, mode="full", source=None, employer=None
+async def collect_locked(
+    session,
+    transport=None,
+    clock=now,
+    target_ids=None,
+    mode="full",
+    source=None,
+    employer=None,
+    progress=None,
 ):
     limit = asyncio.Semaphore(max(1, int(os.getenv("CONCURRENCY", "4"))))
     breaker = Breaker()
@@ -153,6 +153,10 @@ async def _run(
             if (target_ids is None or e.id in target_ids)
             and selected(e, mode, source, employer, clock())
         ]
+        if progress:
+            progress.plan(len(targets))
+            if not targets:
+                return 0
         run = Run(started=clock(), attempted=len(targets))
         db.add(run)
         db.flush()
@@ -178,7 +182,7 @@ async def _run(
                                 milliseconds=0,
                             )
                         )
-                    return
+                    return "skipped", 0, None
                 feed.kind = kind
                 source = f"{kind}:{board}"
                 start = time.monotonic()
@@ -222,7 +226,7 @@ async def _run(
                             result.error = str(exc)
                             result.milliseconds = 0
                             db.add(result)
-                            return
+                            return "skipped", 0, None
                         e.failures = (e.failures or 0) + 1
                         result.complete = False
                         result.status = "failed"
@@ -238,8 +242,14 @@ async def _run(
                     result.http = feed.status
                     result.milliseconds = round((time.monotonic() - start) * 1000)
                     db.add(result)
+                    return result.status, result.retrieved or 0, run.new
 
-        await asyncio.gather(*(check(*args) for args in targets))
+        async def observe(args):
+            status, count, new = await check(*args)
+            if progress:
+                progress.record(status, count, new)
+
+        await asyncio.gather(*(observe(args) for args in targets))
     with session.begin() as db:
         r = db.get(Run, rid)
         r.finished = clock()

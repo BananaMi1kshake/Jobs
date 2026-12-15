@@ -174,3 +174,66 @@ input[type="number"] {
 td:nth-child(2) {
   min-width: 225px;
 }
+.collection {
+  background: white;
+  border: 1px solid #dce2ec;
+  border-radius: 10px;
+  padding: 16px;
+  margin: 0 0 14px;
+}
+.collection.first {
+  background: #e7f5f0;
+  border-color: #86baab;
+}
+.collection h2 {
+  margin: 0 0 8px;
+}
+.actions,
+.counts,
+.launcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.first .actions,
+.counts,
+.launcher {
+  margin-top: 12px;
+}
+.launcher {
+  overflow-wrap: anywhere;
+  color: #53617a;
+}
+.launcher button {
+  padding: 5px 8px;
+  font-size: 13px;
+}
+.actions button {
+  font-size: 14px;
+}
+.primary {
+  background: #00675e;
+  color: white;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+.progress,
+.collection [role="alert"] {
+  margin-top: 16px;
+  line-height: 1.55;
+}
+.progress progress {
+  width: 100%;
+  accent-color: #00675e;
+}
+.counts {
+  gap: 4px 16px;
+}
+@media (max-width: 600px) {
+  .actions button {
+    width: 100%;
+  }
+}

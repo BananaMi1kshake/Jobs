@@ -1,6 +1,8 @@
-# GameCareer • Phase 2.7
+# GameCareer • Phase 2.7.1
 
-**macOS:** [Download the installer](https://raw.githubusercontent.com/BananaMi1kshake/Jobs/v2.7.0/downloads/GameCareer-macOS-2.7.0.zip), unzip it and double-click **Install GameCareer.command**. Open **GameCareer.app** for later launches. See the [Mac guide](MACOS.md) for restore, updates and the native verification checklist.
+**macOS:** [Download the installer](https://raw.githubusercontent.com/BananaMi1kshake/Jobs/v2.7.1/downloads/GameCareer-macOS-2.7.1.zip), unzip it and double-click **Install GameCareer.command**. Open **GameCareer.app** for later launches. See the [Mac guide](MACOS.md) for restore, updates and the native verification checklist.
+
+**Already on 2.7.0?** Double-click **Update GameCareer.command** in your existing folder. Open the updated dashboard and choose **Start first collection**. For later searches choose **Refresh due sources**. Find the app at `~/Applications/GameCareer.app` or use **Reveal app in Finder**.
 
 For development use the [two-server guide](PHASE25.md), [manual analysis workflow](MANUAL.md) and [recovery and search report](evidence/phase25/README.md). HeadHunter automation stays off. The Phase 2 workflow below is for full historical verification and can generate many requests. Use the local guide for normal operation.
 
@@ -116,3 +118,7 @@ See [the exchange design](MANUAL.md) for versioned schemas, privacy, validation 
 - [x] Deterministic geographic triage, manual analysis contracts, dashboard and isolated tests
 - [x] Verify API documentation, discover public boards and test the four adapter routes
 - [x] Phase 2.5 live recovery, classification audit, editable CVs, manual exchange and application tracking
+
+## Dashboard regression test
+
+Build the frontend and prepare the backend virtual environment at `backend/.venv`. With Python Playwright and Chromium available, run `PYTHONPATH=mac python backend/tests/dashboard_browser.py` from the repository root. It starts the installed server in a temporary home and substitutes a synthetic job board. It checks progress, navigation, automatic vacancy and count refresh, and service reuse. Playwright is a development tool and is absent from the installer.

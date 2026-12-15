@@ -268,3 +268,33 @@ def test_restore_rollback_after_failed_switch(home, code, tmp_path, monkeypatch)
         m.deploy(code, home, stage, tmp_path / "current", True)
     with sqlite3.connect(home / "career.db") as db:
         assert db.execute("select title from vacancies").fetchone() == ("Artist",)
+
+
+def test_installed_collection_preserves_workspace(home, code):
+    import time
+
+    fixture_db(home / "career.db")
+    url = m.start(code, home)
+    try:
+        with httpx.Client(base_url=url, trust_env=False) as c:
+            token = c.get("/api/operations").json()["token"]
+            response = c.post(
+                "/api/operations",
+                json={"action": "full"},
+                headers={"origin": url.rstrip("/"), "x-gamecareer-token": token},
+            )
+            assert response.status_code == 202
+            for _ in range(100):
+                job = c.get("/api/operations").json()["operation"]
+                if job["status"] != "running":
+                    break
+                time.sleep(0.02)
+            assert job["status"] == "complete" and job["total"] == 0
+            assert c.get("/api/dashboard").json()["first_run"]
+        with sqlite3.connect(home / "career.db") as db:
+            assert db.execute(
+                "select vacancy_id,status from applications"
+            ).fetchall() == [(88, "Saved")]
+            assert db.execute("pragma integrity_check").fetchone() == ("ok",)
+    finally:
+        m.stop(home)

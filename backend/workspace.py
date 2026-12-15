@@ -1,11 +1,12 @@
 from fastapi import APIRouter, HTTPException, Request
 from fastapi.responses import JSONResponse
 
-from batches import Edit, current, edit, excluded, export, profiles, receive
+from batches import Edit, current, edit, excluded, export, profile, profiles, receive
 from batches import Request as Selection
 from fit import AREAS, LEVELS, assess
 from intake import STATUSES, Entry, intake, parse_entries, track
 from models import Analysis, Application, Observation, Profile, Session, Vacancy
+from writers import Busy, writer
 
 router = APIRouter(prefix="/api")
 
@@ -25,13 +26,18 @@ def invalid(request: Request, exc: ValueError):
 
 @router.get("/profiles")
 def list_profiles():
-    with Session.begin() as db:
-        return {
-            "profiles": profiles(db),
-            "statuses": STATUSES,
-            "levels": LEVELS,
-            "areas": AREAS,
-        }
+    try:
+        with writer(Session), Session.begin() as db:
+            rows = profiles(db)
+    except Busy:
+        with Session() as db:
+            rows = [profile(p) for p in db.query(Profile).order_by(Profile.id)]
+    return {
+        "profiles": rows,
+        "statuses": STATUSES,
+        "levels": LEVELS,
+        "areas": AREAS,
+    }
 
 
 @router.put("/profiles/{pid}")

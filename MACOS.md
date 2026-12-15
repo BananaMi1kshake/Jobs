@@ -1,11 +1,26 @@
-# GameCareer for macOS · 2.7
+# GameCareer for macOS · 2.7.1
 
-[Download the Mac installer ZIP](https://raw.githubusercontent.com/BananaMi1kshake/Jobs/v2.7.0/downloads/GameCareer-macOS-2.7.0.zip) · [Release and checksum](https://github.com/BananaMi1kshake/Jobs/releases/tag/v2.7.0)
+[Download the Mac installer ZIP](https://raw.githubusercontent.com/BananaMi1kshake/Jobs/v2.7.1/downloads/GameCareer-macOS-2.7.1.zip) · [Release and checksum](https://github.com/BananaMi1kshake/Jobs/releases/tag/v2.7.1)
 
 1. Extract the ZIP. Keep its files together in a folder you control.
 2. Double-click **Install GameCareer.command**. Terminal shows progress and asks for any missing tools. No manual clone or administrator command is part of this installer.
 3. Choose a fresh installation or restore. For the private snapshot select **GameCareer-1437.tar.gpg**, then the **recovery key text file** when Finder asks. A fresh database has employer seeds and zero collected roles.
 4. Accept the launch prompt. For subsequent use, open **GameCareer.app** in your home folder’s **Applications** directory. Drag it to the Dock if desired. Reopening the app reuses the existing service. Use the launcher instead of bookmarking the changing port.
+
+## Updating from 2.7.0
+
+Double-click **Update GameCareer.command** in the original folder, wait for the check and build to finish, and accept the browser prompt. Close the old tab. The updater makes a safety backup and keeps your database. This release needs no schema migration or restore.
+
+Find **GameCareer.app** in Finder under **Go → Home → Applications**. You can also press Shift–Command–G and enter `~/Applications/`. The system-wide Applications folder is a different location. The new installer offers to reveal the app. The updated dashboard also has **Reveal app in Finder**, even when using the older updater.
+
+## Collect vacancies
+
+1. Choose **Start first collection** to fetch listings from enabled sources. The registry alone contains no vacancies. You can browse during collection. Wait for completion before editing, updating or stopping the service.
+2. **Refresh due sources** checks boards that have never been attempted or whose interval has elapsed (normally 24 hours). **Refresh all enabled sources** runs a full pass. **Retry failed sources** targets errors. Failed checks leave existing listings open.
+3. **Verify enabled sources** tests connections without importing jobs. **Verify and activate eligible sources** checks known inactive boards after confirmation. Only eligible boards that pass are enabled. Mixed and excluded employers stay off. Refresh all afterward to collect their jobs.
+4. The table and counts reload when the operation ends. New counts come from the latest finished collection with attempts. The successful timestamp uses the most recent fully successful run. Professional relevance includes direct, transferable and transition roles. See **Employers** and **Diagnostics** for details.
+
+Collection controls use a loopback service, local browser origin checks and a service token. Keep this service private. Do not forward the port. Live employer requests require internet access. HeadHunter automation stays off.
 
 ## Requirements and security
 
@@ -40,14 +55,15 @@ Updates are manual. The installer prepares code under `~/Applications/.GameCaree
 - **Blocked or missing files** — Extract the complete ZIP again using Finder. Review security settings. Check the final Terminal message.
 - **Missing runtime** — Reinstall Python 3.12 and rerun Install. For npm or pip errors check connectivity, storage and package availability.
 - **Busy or unverified service** — Wait for the active operation. Check logs. If a service cannot be verified, restart the Mac before retrying. Do not terminate an unknown port owner.
-- **Empty dashboard** — Confirm the data folder and use Restore. Installation never starts live collection. For developer collection, use the [existing CLI](PHASE25.md) in a configured checkout with `export GAMECAREER_HOME="$HOME/Library/Application Support/GameCareer"` in that shell. Stop the installed app first and unset the variable before development or tests.
+- **Empty dashboard** — Choose **Start first collection**. If a check failed, inspect **Diagnostics** and retry. Use Restore only to recover a previous database.
 - **Developer workflow** — The existing FastAPI and Vite workflow remains available with its default backend/career.db or DATABASE_URL. The installed app serves frontend/dist, SPA navigation and /api from one ephemeral IPv4 loopback socket. /api/health returns application and version. The launcher checks a fresh challenge against a private instance key. Access is local to the computer and has no multi-user authentication.
 
 ## Physical Mac verification checklist
 
-The automated checks ran on Linux. No native Mac test or notarization is claimed.
+The automated checks ran on Linux. A fresh Linux installation collected 1,370 vacancies from 43 enabled boards in one live Chromium check. Counts vary over time. No native Mac test or notarization is claimed.
 
 - [ ] On Intel and Apple Silicon, extract the ZIP and verify the Finder command opens with executable permissions. Check prerequisite prompts and Gatekeeper behavior.
+- [ ] Update from 2.7.0, check existing records, reveal the app in Finder and confirm collection refreshes the table.
 - [ ] Install once, confirm the launcher in the user Applications folder and launch from the Dock. Open twice and confirm both tabs use the same address.
 - [ ] Stop the app, select the encrypted backup and recovery key, and confirm 1,437 stored vacancies before refreshing. Verify profiles, tracking and export.
 - [ ] Create a backup, cancel a restore and verify no data changed. Check both Finder shortcuts.

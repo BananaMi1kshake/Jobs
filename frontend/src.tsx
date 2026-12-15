@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import "./style.css";
+import { Collection } from "./collection";
 
 import { Tools, Inspector, Settings, api } from "./tools";
 type Employer = {
@@ -84,6 +85,16 @@ type Source = {
   error: string | null;
 };
 type Dashboard = {
+  daily: {
+    open: number;
+    relevant: number;
+    worldwide: number;
+    kazakhstan: number;
+    new: number;
+    monitored: number;
+    last: string | null;
+  };
+  first_run: boolean;
   overview: Record<string, Record<string, number>>;
   coverage: Record<string, number>;
   employers: Employer[];
@@ -178,7 +189,17 @@ function App() {
     sources = [],
   } = data ?? {};
   const latest = runs[0];
+  const daily = data?.daily;
   const stats = {
+    "Open vacancies": daily?.open,
+    "Professionally relevant": daily?.relevant,
+    "Explicitly worldwide": daily?.worldwide,
+    "Kazakhstan compatible": daily?.kazakhstan,
+    "New in latest collection": daily?.new,
+    "Monitored employers": daily?.monitored,
+    "Last successful collection": date(daily?.last),
+  };
+  const diagnostics = {
     ...data?.coverage,
     "Remote mentions": data?.overview?.["remote mention"]?.True ?? 0,
     Worldwide: data?.overview?.geography?.worldwide ?? 0,
@@ -220,15 +241,20 @@ function App() {
         <strong>
           <span>◈</span> GameCareer
         </strong>
-        <button onClick={refresh}>↻ Refresh</button>
+        <button onClick={refresh}>↻ Reload dashboard</button>
       </header>
-      <h1>Collection overview</h1>
+      <h1>Vacancy overview</h1>
       {error ? (
         <p role="alert">Cannot load data. Check the API and refresh.</p>
       ) : !data ? (
         <p>Loading registry…</p>
       ) : (
         <>
+          <Collection
+            first={data.first_run}
+            attempted={runs.some((r) => r.attempted > 0)}
+            refresh={refresh}
+          />
           <section>
             {Object.entries(stats).map(([k, v]) => (
               <article key={k}>
@@ -237,27 +263,6 @@ function App() {
               </article>
             ))}
           </section>
-          <details>
-            <summary>Open vacancy breakdown</summary>
-            <section>
-              {[
-                "ats",
-                "function",
-                "geography",
-                "language",
-                "contradictory",
-              ].map((k) => (
-                <article key={k}>
-                  <strong>{k}</strong>
-                  {Object.entries(data.overview?.[k] ?? {}).map(([v, n]) => (
-                    <div key={v}>
-                      {v} · {n}
-                    </div>
-                  ))}
-                </article>
-              ))}
-            </section>
-          </details>
           <nav>
             {["Vacancies", "Employers", "Diagnostics"].map((t) => (
               <button
@@ -500,6 +505,38 @@ function App() {
             </Table>
           ) : (
             <>
+              <h2>Collection and source statistics</h2>
+              <section>
+                {Object.entries(diagnostics).map(([k, v]) => (
+                  <article key={k}>
+                    {k}
+                    <b>{v ?? "—"}</b>
+                  </article>
+                ))}
+              </section>
+              <details>
+                <summary>Open vacancy breakdown</summary>
+                <section>
+                  {[
+                    "ats",
+                    "function",
+                    "geography",
+                    "language",
+                    "contradictory",
+                  ].map((k) => (
+                    <article key={k}>
+                      <strong>{k}</strong>
+                      {Object.entries(data.overview?.[k] ?? {}).map(
+                        ([v, n]) => (
+                          <div key={v}>
+                            {v} · {n}
+                          </div>
+                        ),
+                      )}
+                    </article>
+                  ))}
+                </section>
+              </details>
               <h2>Run history</h2>
               <Table
                 headers="Run|Start|Status|Attempted|Passed|Failed|Skipped|Requests|HTTP 2xx|Request failures|Raw|Unique|New|Updated|Unchanged|Duplicates prevented|Newly missing|Closed|Duration (ms)"

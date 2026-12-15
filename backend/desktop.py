@@ -57,7 +57,7 @@ def serve():
 
     import uvicorn
 
-    from api import app
+    from api import app, operations
 
     directory = Path(os.environ["GAMECAREER_HOME"])
     key = os.environ["GAMECAREER_INSTANCE"]
@@ -67,7 +67,9 @@ def serve():
 
     class LocalServer(uvicorn.Server):
         async def on_tick(self, counter):
-            return stop.exists() or await super().on_tick(counter)
+            return (
+                stop.exists() and operations.snapshot()["status"] != "running"
+            ) or await super().on_tick(counter)
 
     with (directory / "service.lock").open("a") as lock, socket.socket() as sock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)

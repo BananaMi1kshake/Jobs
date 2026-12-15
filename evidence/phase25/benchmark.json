@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "observed": "2026-12-15 UTC",
+  "scope": "Exact normalized title and employer, including unsupported sources. Public apply action on employer or named employer board.",
+  "brands_confirmed": 8,
+  "counts": {
+    "open": 4,
+    "expired": 0,
+    "unverified": 4,
+    "inaccessible": 3
+  },
+  "discovered": 1,
+  "recall": 0.25,
+  "cases": [
+    {
+      "employer": "Favo Games",
+      "title": "Business Development Manager",
+      "identity": "brand confirmed",
+      "availability": "open",
+      "source": "careers",
+      "official_url": "https://favogames.com/careers/business-development-manager",
+      "evidence_url": "https://favogames.com/careers",
+      "location": "Remote · anywhere",
+      "reason": "Listed with application link. No monitored feed",
+      "registry": false,
+      "supported": false,
+      "automatic_id": null,
+      "professional": {
+        "level": "direct",
+        "role": "business development",
+        "trigger": "title",
+        "evidence": "Business Development"
+      },
+      "area": "worldwide",
+      "evidence": [
+        "Remote · anywhere"
+      ]
+    },
+    {
+      "employer": "Blaze Burst",
+      "title": "Business Development and Publishing Manager",
+      "identity": "unverified",
+      "availability": "inaccessible",
+      "source": "unknown",
+      "official_url": "",
+      "evidence_url": "",
+      "location": "",
+      "reason": "Candidate site challenge. Domain ownership unconfirmed",
+      "registry": false,
+      "supported": false,
+      "automatic_id": null,
+      "professional": {
+        "level": "direct",
+        "role": "business development",
+        "trigger": "title",
+        "evidence": "Business Development"
+      },
+      "area": "unknown",
+      "evidence": []
+    },
+    {
+      "employer": "Azur Games",
+      "title": "Business Development Manager",
+      "identity": "brand confirmed",
+      "availability": "unverified",
+      "source": "website",
+      "official_url": "",
+      "evidence_url": "https://azurgames.com/",
+      "location": "",
+      "reason": "Job inquiries link only",
+      "registry": true,
+      "supported": false,
+      "automatic_id": null,
+      "professional": {
+        "level": "direct",
+        "role": "business development",
+        "trigger": "title",
+        "evidence": "Business Development"
+      },
+      "area": "unknown",
+      "evidence": []
+    },
+    {
+      "employer": "Mediacube",
+      "title": "Business Development Manager, YouTube Playables",
+      "identity": "brand confirmed",
+      "availability": "unverified",
+      "source": "careers",
+      "official_url": "",
+      "evidence_url": "https://mediacube.io/en/vacancies",
+      "location": "",
+      "reason": "Product mention alone does not verify a role",
+      "registry": false,
+      "supported": false,
+      "automatic_id": null,
+      "professional": {
+        "level": "direct",
+        "role": "business development",
+        "trigger": "title",
+        "evidence": "Business Development"
+      },
+      "area": "unknown",
+      "evidence": []
+    },
+    {
+      "employer": "Xsolla",
+      "title": "Developer Evangelist, Community",
+      "identity": "brand confirmed",
+      "availability": "open",
+      "source": "lever",
+      "official_url": "https://jobs.lever.co/xsolla/a5f7382d-eb1a-4f54-9fd1-8703d38e0a86",
+      "evidence_url": "https://jobs.lever.co/xsolla/a5f7382d-eb1a-4f54-9fd1-8703d38e0a86",
+      "location": "Remote",
+      "reason": "",
+      "registry": true,
+      "supported": true,
+      "automatic_id": 519,
+      "professional": {
+        "level": "direct",
+        "role": "developer relations",
+        "trigger": "title",
+        "evidence": "Developer Evangelist"
+      },
+      "area": "remote unconfirmed",
+      "evidence": [
+        "Remote"
+      ]
+    },
+    {
+      "employer": "MY.GAMES",
+      "title": "MGVC Operations Manager",
+      "identity": "unverified",
+      "availability": "inaccessible",
+      "source": "unknown",
+      "official_url": "",
+      "evidence_url": "",
+      "location": "",
+      "reason": "Site unavailable or challenge",
+      "registry": true,
+      "supported": false,
+      "automatic_id": null,
+      "professional": {
+        "level": "weak",
+        "role": "operations",
+        "trigger": "title",
+        "evidence": "Operations"
+      },
+      "area": "unknown",
+      "evidence": []
+    },
+    {
+      "employer": "Indigo VC",
+      "title": "Account Lead, Game Studio Partnerships",
+      "identity": "unverified",
+      "availability": "inaccessible",
+      "source": "unknown",
+      "official_url": "",
+      "evidence_url": "",
+      "location": "",
+      "reason": "Candidate site challenge. Domain ownership unconfirmed",
+      "registry": false,
+      "supported": false,
+      "automatic_id": null,
+      "professional": {
+        "level": "direct",
+        "role": "partnerships",
+        "trigger": "title",
+        "evidence": "Partnerships"
+      },
+      "area": "unknown",
+      "evidence": []
+    },
+    {
+      "employer": "SnoopGame",
+      "title": "Business Development Manager",
+      "identity": "brand confirmed",
+      "availability": "open",
+      "source": "GameDev DOU",
+      "official_url": "",
+      "evidence_url": "https://gamedev.dou.ua/jobs/companies/snoopgame-qa/vacancies/381626/",
+      "location": "віддалено",
+      "reason": "Public role with application action on DOU. No automated connector",
+      "registry": false,
+      "supported": false,
+      "automatic_id": null,
+      "professional": {
+        "level": "direct",
+        "role": "business development",
+        "trigger": "title",
+        "evidence": "Business Development"
+      },
+      "area": "remote unconfirmed",
+      "evidence": [
+        "віддалено"
+      ]
+    },
+    {
+      "employer": "Yodo1",
+      "title": "Senior Game Scout",
+      "identity": "brand confirmed",
+      "availability": "open",
+      "source": "careers",
+      "official_url": "",
+      "evidence_url": "https://www.yodo1.com/en/careers",
+      "location": "100% Remote",
+      "reason": "Apply Now on careers list. No verified board or standalone link captured",
+      "registry": true,
+      "supported": false,
+      "automatic_id": null,
+      "professional": {
+        "level": "direct",
+        "role": "scouting and licensing",
+        "trigger": "title",
+        "evidence": "Game Scout"
+      },
+      "area": "remote unconfirmed",
+      "evidence": [
+        "100% Remote"
+      ]
+    },
+    {
+      "employer": "Mobidictum",
+      "title": "Studio Relations Manager",
+      "identity": "brand confirmed",
+      "availability": "unverified",
+      "source": "careers",
+      "official_url": "",
+      "evidence_url": "https://mobidictum.com/careers/",
+      "location": "",
+      "reason": "No matching listing in inspected page",
+      "registry": false,
+      "supported": false,
+      "automatic_id": null,
+      "professional": {
+        "level": "direct",
+        "role": "relations",
+        "trigger": "title",
+        "evidence": "Studio Relations"
+      },
+      "area": "unknown",
+      "evidence": []
+    },
+    {
+      "employer": "Poki",
+      "title": "Account Manager",
+      "identity": "brand confirmed",
+      "availability": "unverified",
+      "source": "careers",
+      "official_url": "",
+      "evidence_url": "https://poki.com/jobs/",
+      "location": "",
+      "reason": "No matching listing in inspected page",
+      "registry": true,
+      "supported": false,
+      "automatic_id": null,
+      "professional": {
+        "level": "direct",
+        "role": "account management",
+        "trigger": "title",
+        "evidence": "Account Manager"
+      },
+      "area": "unknown",
+      "evidence": []
+    }
+  ]
+}

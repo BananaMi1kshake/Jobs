@@ -1,0 +1,1246 @@
+[
+  {
+    "run": {
+      "id": 9,
+      "started": "2026-12-15 12:01:03.528776",
+      "finished": "2026-12-15 12:01:43.542164",
+      "status": "success",
+      "requests": 77,
+      "responses_ok": 76,
+      "unchanged": 1383,
+      "closed": 0,
+      "unique_count": 1431,
+      "prevented": 26,
+      "duration_ms": 40013,
+      "attempted": 59,
+      "successful": 59,
+      "failed": 0,
+      "retrieved": 1457,
+      "new": 44,
+      "updated": 4,
+      "duplicates": 1383,
+      "potential": 6,
+      "errors": []
+    },
+    "checks": [
+      {
+        "employer_id": 14,
+        "source": "lever_eu:kwalee",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 21,
+        "complete": true,
+        "milliseconds": 2366
+      },
+      {
+        "employer_id": 11,
+        "source": "workable:zeptolab",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 1,
+        "complete": false,
+        "milliseconds": 2389
+      },
+      {
+        "employer_id": 1,
+        "source": "greenhouse:riotgames",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 191,
+        "complete": true,
+        "milliseconds": 3582
+      },
+      {
+        "employer_id": 3,
+        "source": "greenhouse:roblox",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 249,
+        "complete": true,
+        "milliseconds": 4377
+      },
+      {
+        "employer_id": 24,
+        "source": "workable:team-17-digital",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 2,
+        "complete": false,
+        "milliseconds": 2790
+      },
+      {
+        "employer_id": 33,
+        "source": "lever_eu:innogames",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 4,
+        "complete": true,
+        "milliseconds": 1784
+      },
+      {
+        "employer_id": 39,
+        "source": "ashby:good-job-games",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 27,
+        "complete": true,
+        "milliseconds": 1357
+      },
+      {
+        "employer_id": 41,
+        "source": "ashby:biggergames",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 15,
+        "complete": true,
+        "milliseconds": 918
+      },
+      {
+        "employer_id": 16,
+        "source": "recruitee:crazygames",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 4,
+        "complete": true,
+        "milliseconds": 5576
+      },
+      {
+        "employer_id": 40,
+        "source": "lever:spyke-games",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 4,
+        "complete": true,
+        "milliseconds": 2573
+      },
+      {
+        "employer_id": 29,
+        "source": "lever:xsolla",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 179,
+        "complete": true,
+        "milliseconds": 5821
+      },
+      {
+        "employer_id": 42,
+        "source": "workable:homa-games",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 20,
+        "complete": false,
+        "milliseconds": 2163
+      },
+      {
+        "employer_id": 61,
+        "source": "greenhouse:wooga",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 3,
+        "complete": true,
+        "milliseconds": 1410
+      },
+      {
+        "employer_id": 54,
+        "source": "greenhouse:sggcareers",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 2,
+        "complete": true,
+        "milliseconds": 2044
+      },
+      {
+        "employer_id": 45,
+        "source": "teamtailor:careers.madbox.io",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 0,
+        "complete": false,
+        "milliseconds": 4170
+      },
+      {
+        "employer_id": 62,
+        "source": "lever:kolibrigames",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 4,
+        "complete": true,
+        "milliseconds": 1493
+      },
+      {
+        "employer_id": 65,
+        "source": "greenhouse:tactilegames",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 1,
+        "complete": true,
+        "milliseconds": 1612
+      },
+      {
+        "employer_id": 72,
+        "source": "greenhouse:studiokraftonboard",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 3,
+        "complete": true,
+        "milliseconds": 1091
+      },
+      {
+        "employer_id": 46,
+        "source": "teamtailor:careers.tap-nation.io",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 0,
+        "complete": false,
+        "milliseconds": 5893
+      },
+      {
+        "employer_id": 73,
+        "source": "ashby:hoyoverse",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 24,
+        "complete": true,
+        "milliseconds": 1060
+      },
+      {
+        "employer_id": 66,
+        "source": "teamtailor:sybo",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 5,
+        "complete": false,
+        "milliseconds": 3314
+      },
+      {
+        "employer_id": 75,
+        "source": "lever:larian",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 70,
+        "complete": true,
+        "milliseconds": 1076
+      },
+      {
+        "employer_id": 77,
+        "source": "greenhouse:housemarque",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 4,
+        "complete": true,
+        "milliseconds": 1170
+      },
+      {
+        "employer_id": 79,
+        "source": "greenhouse:naughtydog",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 10,
+        "complete": true,
+        "milliseconds": 1396
+      },
+      {
+        "employer_id": 80,
+        "source": "greenhouse:insomniac",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 1,
+        "complete": true,
+        "milliseconds": 1609
+      },
+      {
+        "employer_id": 67,
+        "source": "teamtailor:career.snowprintstudios.com",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 6,
+        "complete": false,
+        "milliseconds": 5006
+      },
+      {
+        "employer_id": 85,
+        "source": "greenhouse:pdi",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 18,
+        "complete": true,
+        "milliseconds": 1558
+      },
+      {
+        "employer_id": 109,
+        "source": "teamtailor:careers.embark-studios.com",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 6,
+        "complete": false,
+        "milliseconds": 4434
+      },
+      {
+        "employer_id": 107,
+        "source": "teamtailor:apply.ioi.dk",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 1,
+        "complete": false,
+        "milliseconds": 5884
+      },
+      {
+        "employer_id": 112,
+        "source": "teamtailor:jobs.coffeestain.com",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 1,
+        "complete": false,
+        "milliseconds": 5573
+      },
+      {
+        "employer_id": 117,
+        "source": "workable:rebellion",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 31,
+        "complete": false,
+        "milliseconds": 2316
+      },
+      {
+        "employer_id": 110,
+        "source": "teamtailor:jobs.arrowheadgamestudios.com",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 0,
+        "complete": false,
+        "milliseconds": 6612
+      },
+      {
+        "employer_id": 124,
+        "source": "lever:bhvr",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 13,
+        "complete": true,
+        "milliseconds": 1589
+      },
+      {
+        "employer_id": 191,
+        "source": "greenhouse:2k",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 73,
+        "complete": true,
+        "milliseconds": 1507
+      },
+      {
+        "employer_id": 192,
+        "source": "greenhouse:sonyinteractiveentertainmentglobal",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 181,
+        "complete": true,
+        "milliseconds": 2564
+      },
+      {
+        "employer_id": 193,
+        "source": "greenhouse:twitch",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 50,
+        "complete": true,
+        "milliseconds": 2009
+      },
+      {
+        "employer_id": 194,
+        "source": "ashby:bloxd",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 0,
+        "complete": true,
+        "milliseconds": 860
+      },
+      {
+        "employer_id": 163,
+        "source": "recruitee:playtestcloud",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 0,
+        "complete": true,
+        "milliseconds": 3767
+      },
+      {
+        "employer_id": 196,
+        "source": "greenhouse:crystaldynamics",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 7,
+        "complete": true,
+        "milliseconds": 1145
+      },
+      {
+        "employer_id": 136,
+        "source": "teamtailor:jobs.rawfury.com",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 5,
+        "complete": false,
+        "milliseconds": 5787
+      },
+      {
+        "employer_id": 198,
+        "source": "greenhouse:nex",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 46,
+        "complete": true,
+        "milliseconds": 1695
+      },
+      {
+        "employer_id": 199,
+        "source": "ashby:SecondDinner",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 0,
+        "complete": true,
+        "milliseconds": 769
+      },
+      {
+        "employer_id": 200,
+        "source": "greenhouse:spcareers",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 8,
+        "complete": true,
+        "milliseconds": 1118
+      },
+      {
+        "employer_id": 197,
+        "source": "lever:kabam",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 24,
+        "complete": true,
+        "milliseconds": 2920
+      },
+      {
+        "employer_id": 205,
+        "source": "lever:vrchat",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 6,
+        "complete": true,
+        "milliseconds": 1413
+      },
+      {
+        "employer_id": 206,
+        "source": "lever:sandboxvr",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 36,
+        "complete": true,
+        "milliseconds": 1593
+      },
+      {
+        "employer_id": 211,
+        "source": "greenhouse:bonfirestudiosinc",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 1,
+        "complete": true,
+        "milliseconds": 1010
+      },
+      {
+        "employer_id": 213,
+        "source": "ashby:badrobotgames",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 0,
+        "complete": true,
+        "milliseconds": 782
+      },
+      {
+        "employer_id": 224,
+        "source": "ashby:generalintuition-medal",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 7,
+        "complete": true,
+        "milliseconds": 778
+      },
+      {
+        "employer_id": 220,
+        "source": "greenhouse:eslfaceitgrouplimited",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 22,
+        "complete": true,
+        "milliseconds": 1424
+      },
+      {
+        "employer_id": 231,
+        "source": "greenhouse:unknownworlds",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 4,
+        "complete": true,
+        "milliseconds": 1146
+      },
+      {
+        "employer_id": 252,
+        "source": "greenhouse:havenenglish",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 1,
+        "complete": true,
+        "milliseconds": 1637
+      },
+      {
+        "employer_id": 265,
+        "source": "ashby:eneba",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 24,
+        "complete": true,
+        "milliseconds": 866
+      },
+      {
+        "employer_id": 253,
+        "source": "greenhouse:gramgamescareers",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 3,
+        "complete": true,
+        "milliseconds": 1632
+      },
+      {
+        "employer_id": 262,
+        "source": "lever:mistplay",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 5,
+        "complete": true,
+        "milliseconds": 1326
+      },
+      {
+        "employer_id": 268,
+        "source": "ashby:fnatic",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 1,
+        "complete": true,
+        "milliseconds": 878
+      },
+      {
+        "employer_id": 277,
+        "source": "greenhouse:nmcareers",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 6,
+        "complete": true,
+        "milliseconds": 1168
+      },
+      {
+        "employer_id": 276,
+        "source": "workable:jagex-limited",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 5,
+        "complete": false,
+        "milliseconds": 1981
+      },
+      {
+        "employer_id": 266,
+        "source": "lever:Coda",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 22,
+        "complete": true,
+        "milliseconds": 6881
+      }
+    ],
+    "skipped": 0,
+    "shared_gateway": false,
+    "lost_ids": 0,
+    "changed_discovery": 0,
+    "total": 1437,
+    "distinct_urls": 1437
+  },
+  {
+    "run": {
+      "id": 10,
+      "started": "2026-12-15 12:01:43.562362",
+      "finished": "2026-12-15 12:02:25.964551",
+      "status": "success",
+      "requests": 77,
+      "responses_ok": 76,
+      "unchanged": 1431,
+      "closed": 0,
+      "unique_count": 1431,
+      "prevented": 26,
+      "duration_ms": 42402,
+      "attempted": 59,
+      "successful": 59,
+      "failed": 0,
+      "retrieved": 1457,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 1431,
+      "potential": 0,
+      "errors": []
+    },
+    "checks": [
+      {
+        "employer_id": 14,
+        "source": "lever_eu:kwalee",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 21,
+        "complete": true,
+        "milliseconds": 1113
+      },
+      {
+        "employer_id": 1,
+        "source": "greenhouse:riotgames",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 191,
+        "complete": true,
+        "milliseconds": 2240
+      },
+      {
+        "employer_id": 11,
+        "source": "workable:zeptolab",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 1,
+        "complete": false,
+        "milliseconds": 2250
+      },
+      {
+        "employer_id": 3,
+        "source": "greenhouse:roblox",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 249,
+        "complete": true,
+        "milliseconds": 2955
+      },
+      {
+        "employer_id": 33,
+        "source": "lever_eu:innogames",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 4,
+        "complete": true,
+        "milliseconds": 891
+      },
+      {
+        "employer_id": 39,
+        "source": "ashby:good-job-games",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 27,
+        "complete": true,
+        "milliseconds": 595
+      },
+      {
+        "employer_id": 24,
+        "source": "workable:team-17-digital",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 2,
+        "complete": false,
+        "milliseconds": 2329
+      },
+      {
+        "employer_id": 41,
+        "source": "ashby:biggergames",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 15,
+        "complete": true,
+        "milliseconds": 563
+      },
+      {
+        "employer_id": 16,
+        "source": "recruitee:crazygames",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 4,
+        "complete": true,
+        "milliseconds": 4156
+      },
+      {
+        "employer_id": 40,
+        "source": "lever:spyke-games",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 4,
+        "complete": true,
+        "milliseconds": 842
+      },
+      {
+        "employer_id": 42,
+        "source": "workable:homa-games",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 20,
+        "complete": false,
+        "milliseconds": 2072
+      },
+      {
+        "employer_id": 54,
+        "source": "greenhouse:sggcareers",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 2,
+        "complete": true,
+        "milliseconds": 1120
+      },
+      {
+        "employer_id": 45,
+        "source": "teamtailor:careers.madbox.io",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 0,
+        "complete": false,
+        "milliseconds": 3406
+      },
+      {
+        "employer_id": 46,
+        "source": "teamtailor:careers.tap-nation.io",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 0,
+        "complete": false,
+        "milliseconds": 4024
+      },
+      {
+        "employer_id": 61,
+        "source": "greenhouse:wooga",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 3,
+        "complete": true,
+        "milliseconds": 1006
+      },
+      {
+        "employer_id": 62,
+        "source": "lever:kolibrigames",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 4,
+        "complete": true,
+        "milliseconds": 807
+      },
+      {
+        "employer_id": 65,
+        "source": "greenhouse:tactilegames",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 1,
+        "complete": true,
+        "milliseconds": 988
+      },
+      {
+        "employer_id": 72,
+        "source": "greenhouse:studiokraftonboard",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 3,
+        "complete": true,
+        "milliseconds": 1132
+      },
+      {
+        "employer_id": 73,
+        "source": "ashby:hoyoverse",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 24,
+        "complete": true,
+        "milliseconds": 602
+      },
+      {
+        "employer_id": 29,
+        "source": "lever:xsolla",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 179,
+        "complete": true,
+        "milliseconds": 10327
+      },
+      {
+        "employer_id": 67,
+        "source": "teamtailor:career.snowprintstudios.com",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 6,
+        "complete": false,
+        "milliseconds": 3603
+      },
+      {
+        "employer_id": 66,
+        "source": "teamtailor:sybo",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 5,
+        "complete": false,
+        "milliseconds": 3838
+      },
+      {
+        "employer_id": 77,
+        "source": "greenhouse:housemarque",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 4,
+        "complete": true,
+        "milliseconds": 1025
+      },
+      {
+        "employer_id": 79,
+        "source": "greenhouse:naughtydog",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 10,
+        "complete": true,
+        "milliseconds": 1143
+      },
+      {
+        "employer_id": 75,
+        "source": "lever:larian",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 70,
+        "complete": true,
+        "milliseconds": 2318
+      },
+      {
+        "employer_id": 80,
+        "source": "greenhouse:insomniac",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 1,
+        "complete": true,
+        "milliseconds": 1427
+      },
+      {
+        "employer_id": 85,
+        "source": "greenhouse:pdi",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 18,
+        "complete": true,
+        "milliseconds": 1760
+      },
+      {
+        "employer_id": 109,
+        "source": "teamtailor:careers.embark-studios.com",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 6,
+        "complete": false,
+        "milliseconds": 3728
+      },
+      {
+        "employer_id": 112,
+        "source": "teamtailor:jobs.coffeestain.com",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 1,
+        "complete": false,
+        "milliseconds": 2834
+      },
+      {
+        "employer_id": 107,
+        "source": "teamtailor:apply.ioi.dk",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 1,
+        "complete": false,
+        "milliseconds": 4254
+      },
+      {
+        "employer_id": 110,
+        "source": "teamtailor:jobs.arrowheadgamestudios.com",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 0,
+        "complete": false,
+        "milliseconds": 3968
+      },
+      {
+        "employer_id": 124,
+        "source": "lever:bhvr",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 13,
+        "complete": true,
+        "milliseconds": 848
+      },
+      {
+        "employer_id": 191,
+        "source": "greenhouse:2k",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 73,
+        "complete": true,
+        "milliseconds": 1514
+      },
+      {
+        "employer_id": 117,
+        "source": "workable:rebellion",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 31,
+        "complete": false,
+        "milliseconds": 2523
+      },
+      {
+        "employer_id": 163,
+        "source": "recruitee:playtestcloud",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 0,
+        "complete": true,
+        "milliseconds": 2403
+      },
+      {
+        "employer_id": 194,
+        "source": "ashby:bloxd",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 0,
+        "complete": true,
+        "milliseconds": 548
+      },
+      {
+        "employer_id": 192,
+        "source": "greenhouse:sonyinteractiveentertainmentglobal",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 181,
+        "complete": true,
+        "milliseconds": 2167
+      },
+      {
+        "employer_id": 193,
+        "source": "greenhouse:twitch",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 50,
+        "complete": true,
+        "milliseconds": 2274
+      },
+      {
+        "employer_id": 196,
+        "source": "greenhouse:crystaldynamics",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 7,
+        "complete": true,
+        "milliseconds": 1863
+      },
+      {
+        "employer_id": 136,
+        "source": "teamtailor:jobs.rawfury.com",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 5,
+        "complete": false,
+        "milliseconds": 5119
+      },
+      {
+        "employer_id": 199,
+        "source": "ashby:SecondDinner",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 0,
+        "complete": true,
+        "milliseconds": 559
+      },
+      {
+        "employer_id": 198,
+        "source": "greenhouse:nex",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 46,
+        "complete": true,
+        "milliseconds": 1357
+      },
+      {
+        "employer_id": 200,
+        "source": "greenhouse:spcareers",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 8,
+        "complete": true,
+        "milliseconds": 1275
+      },
+      {
+        "employer_id": 211,
+        "source": "greenhouse:bonfirestudiosinc",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 1,
+        "complete": true,
+        "milliseconds": 999
+      },
+      {
+        "employer_id": 213,
+        "source": "ashby:badrobotgames",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 0,
+        "complete": true,
+        "milliseconds": 543
+      },
+      {
+        "employer_id": 206,
+        "source": "lever:sandboxvr",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 36,
+        "complete": true,
+        "milliseconds": 2257
+      },
+      {
+        "employer_id": 224,
+        "source": "ashby:generalintuition-medal",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 7,
+        "complete": true,
+        "milliseconds": 547
+      },
+      {
+        "employer_id": 220,
+        "source": "greenhouse:eslfaceitgrouplimited",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 22,
+        "complete": true,
+        "milliseconds": 1093
+      },
+      {
+        "employer_id": 231,
+        "source": "greenhouse:unknownworlds",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 4,
+        "complete": true,
+        "milliseconds": 1141
+      },
+      {
+        "employer_id": 252,
+        "source": "greenhouse:havenenglish",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 1,
+        "complete": true,
+        "milliseconds": 1174
+      },
+      {
+        "employer_id": 253,
+        "source": "greenhouse:gramgamescareers",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 3,
+        "complete": true,
+        "milliseconds": 1130
+      },
+      {
+        "employer_id": 262,
+        "source": "lever:mistplay",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 5,
+        "complete": true,
+        "milliseconds": 811
+      },
+      {
+        "employer_id": 265,
+        "source": "ashby:eneba",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 24,
+        "complete": true,
+        "milliseconds": 597
+      },
+      {
+        "employer_id": 268,
+        "source": "ashby:fnatic",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 1,
+        "complete": true,
+        "milliseconds": 543
+      },
+      {
+        "employer_id": 266,
+        "source": "lever:Coda",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 22,
+        "complete": true,
+        "milliseconds": 1617
+      },
+      {
+        "employer_id": 277,
+        "source": "greenhouse:nmcareers",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 6,
+        "complete": true,
+        "milliseconds": 1031
+      },
+      {
+        "employer_id": 276,
+        "source": "workable:jagex-limited",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 5,
+        "complete": false,
+        "milliseconds": 2071
+      },
+      {
+        "employer_id": 205,
+        "source": "lever:vrchat",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 6,
+        "complete": true,
+        "milliseconds": 13014
+      },
+      {
+        "employer_id": 197,
+        "source": "lever:kabam",
+        "status": "success",
+        "error": null,
+        "http": 200,
+        "retrieved": 24,
+        "complete": true,
+        "milliseconds": 19641
+      }
+    ],
+    "skipped": 0,
+    "shared_gateway": false,
+    "lost_ids": 0,
+    "changed_discovery": 0,
+    "total": 1437,
+    "distinct_urls": 1437
+  }
+]

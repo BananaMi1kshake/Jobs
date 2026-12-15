@@ -1,0 +1,139 @@
+{
+  "$defs": {
+    "Assessment": {
+      "additionalProperties": false,
+      "properties": {
+        "vacancy_id": {
+          "title": "Vacancy Id",
+          "type": "integer"
+        },
+        "vacancy_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Vacancy Hash",
+          "type": "string"
+        },
+        "score": {
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Score",
+          "type": "integer"
+        },
+        "eligibility": {
+          "title": "Eligibility",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence",
+          "type": "array"
+        },
+        "mandatory": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Mandatory",
+          "type": "array"
+        },
+        "desirable": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Desirable",
+          "type": "array"
+        },
+        "strengths": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Strengths",
+          "type": "array"
+        },
+        "gaps": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Gaps",
+          "type": "array"
+        },
+        "conflicts": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Conflicts",
+          "type": "array"
+        },
+        "possible_igaming": {
+          "title": "Possible Igaming",
+          "type": "boolean"
+        },
+        "recommendation": {
+          "title": "Recommendation",
+          "type": "string"
+        },
+        "cv": {
+          "title": "Cv",
+          "type": "string"
+        }
+      },
+      "required": [
+        "vacancy_id",
+        "vacancy_hash",
+        "score",
+        "eligibility",
+        "evidence",
+        "mandatory",
+        "desirable",
+        "strengths",
+        "gaps",
+        "conflicts",
+        "possible_igaming",
+        "recommendation",
+        "cv"
+      ],
+      "title": "Assessment",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "batch_id": {
+      "format": "uuid",
+      "title": "Batch Id",
+      "type": "string"
+    },
+    "profile_id": {
+      "title": "Profile Id",
+      "type": "integer"
+    },
+    "profile_hash": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Profile Hash",
+      "type": "string"
+    },
+    "assessments": {
+      "items": {
+        "$ref": "#/$defs/Assessment"
+      },
+      "maxItems": 50,
+      "minItems": 1,
+      "title": "Assessments",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "batch_id",
+    "profile_id",
+    "profile_hash",
+    "assessments"
+  ],
+  "title": "Response",
+  "type": "object"
+}

@@ -1,0 +1,607 @@
+dimension,value,count
+status,open,1393
+employer,Riot Games,193
+employer,Roblox,249
+employer,Kwalee,21
+employer,Good Job Games,27
+employer,InnoGames,4
+employer,Xsolla,180
+employer,Spyke Games,4
+employer,Bigger Games,15
+employer,Small Giant Games,2
+employer,Wooga,3
+employer,Kolibri Games,4
+employer,Tactile Games,1
+employer,KRAFTON,3
+employer,HoYoverse,24
+employer,Larian Studios,70
+employer,Housemarque,4
+employer,Naughty Dog,10
+employer,Insomniac Games,1
+employer,Polyphony Digital,18
+employer,Behaviour Interactive,13
+employer,2K,73
+employer,Sony Interactive Entertainment,183
+employer,Twitch,50
+employer,Crystal Dynamics,7
+employer,Kabam,24
+employer,Nex,45
+employer,Socialpoint,8
+employer,VRChat,6
+employer,Bonfire Studios,1
+employer,Sandbox VR,36
+employer,Medal,7
+employer,Unknown Worlds,4
+employer,Haven Studios,1
+employer,Gram Games,3
+employer,Mistplay,5
+employer,Eneba,25
+employer,Coda,22
+employer,Fnatic,1
+employer,NaturalMotion,6
+employer,ESL FACEIT Group,22
+employer,ZeptoLab,1
+employer,Homa,8
+employer,CrazyGames,4
+employer,SYBO,5
+ats,greenhouse,887
+ats,lever_eu,25
+ats,ashby,99
+ats,lever,364
+ats,workable,9
+ats,recruitee,4
+ats,teamtailor,5
+industry,PC and console,409
+industry,Game technology,481
+industry,Mobile,159
+industry,Browser,8
+industry,Publishing,256
+industry,Ecosystem,80
+function,art,99
+function,engineering,500
+function,other,545
+function,production,35
+function,marketing,47
+function,publishing,11
+function,analytics,70
+function,operations,48
+function,partnerships,15
+function,gaming ecosystem,2
+function,account management,7
+function,business development,7
+function,developer relations,2
+function,commercial operations,3
+function,distribution,1
+function,publisher relations,1
+location,"Guangzhou, China",12
+location,"Shanghai, China",46
+location,"Los Angeles, USA",80
+location,"Berlin, Germany",2
+location,Singapore,14
+location,"Seoul, Korea",5
+location,"Los Angeles, USA; Mercer Island, USA; Redwood City, USA",1
+location,"Sydney, Australia",13
+location,"Los Angeles, USA; Mercer Island, USA",11
+location,"Seoul, Korea; Singapore",1
+location,"Los Angeles, USA; Redwood City, USA",1
+location,"Dublin, Ireland",8
+location,"Tokyo, Japan",2
+location,"San Mateo, CA, United States",222
+location,United States,3
+location,"Gurugram, Haryana, India",17
+location,Remote,8
+location,"São Paulo, Brazil",1
+location,"Chicago, Illinois, United States",1
+location,"London, England, United Kingdom",2
+location,"Vancouver, British Columbia, Canada",3
+location,"Leamington Spa, England · Leamington Spa, England · onsite",12
+location,"Bengaluru, Karnataka · Bengaluru, Karnataka · onsite",9
+location,Good Job Games,27
+location,Hamburg · Hamburg · onsite,3
+location,Hamburg · Hamburg · hybrid,1
+location,Shanghai · Shanghai · onsite,5
+location,Beijing · Beijing · remote,1
+location,Baku · Baku · onsite,24
+location,"Los Angeles, United States · Los Angeles, United States · onsite",10
+location,Baku · Baku · hybrid,2
+location,Montreal · Montreal · onsite,8
+location,Vladivostok · Vladivostok · onsite,5
+location,Canada · Canada · remote,6
+location,Beijing · Beijing · Shanghai · remote,1
+location,Cyprus · Cyprus · onsite,1
+location,New York · New York · onsite,2
+location,Tokyo · Tokyo · onsite,8
+location,Tokyo · Tokyo · remote,1
+location,Beijing · Beijing · onsite,2
+location,Canada · Canada · Remote · Shanghai · remote,1
+location,Remote · Remote · remote,6
+location,"Seoul, South Korea · Seoul, South Korea · Tokyo · Mumbai, India · Singapore · Sydney, Australia · Kuala Lumpur · Thailand · remote",3
+location,Perm · Perm · Almaty · Armenia · Baku · CIS · Cyprus · Serbia · remote,2
+location,"Seoul, South Korea · Seoul, South Korea · Tokyo · Kuala Lumpur · remote",1
+location,Serbia · Serbia · Almaty · Armenia · Baku · CIS · Georgia · Cyprus · remote,1
+location,Perm · Perm · Almaty · Armenia · Baku · CIS · Georgia · remote,1
+location,"Seoul, South Korea · Seoul, South Korea · onsite",7
+location,"Los Angeles, United States · Los Angeles, United States · New York · hybrid",1
+location,Tokyo · Tokyo · hybrid,1
+location,CIS · CIS · Baku · Serbia · remote,1
+location,Kuala Lumpur · Kuala Lumpur · Baku · Serbia · remote,1
+location,Montreal · Montreal · Canada · remote,2
+location,Baku · Baku · Almaty · Georgia · CIS · onsite,1
+location,Serbia · Serbia · remote,12
+location,"Sao Paulo, Brazil · Sao Paulo, Brazil · Serbia · Almaty · Armenia · Baku · Barcelona · Berlin, Germany · California · Canada · Cyprus · Dubai, United Arab Emirates · Georgia · Istanbul · Montenegro · Kuala Lumpur · remote",1
+location,"Beijing · Beijing · Tokyo · Shanghai · Seoul, South Korea · Singapore · Hong Kong · Kuala Lumpur · hybrid",1
+location,"Sao Paulo, Brazil · Sao Paulo, Brazil · Mexico City · remote",1
+location,Remote USA · Remote USA · remote,10
+location,Singapore · Singapore · onsite,1
+location,"Dubai, United Arab Emirates · Dubai, United Arab Emirates · onsite",1
+location,Kuala Lumpur · Kuala Lumpur · onsite,11
+location,"Berlin, Germany · Berlin, Germany · onsite",1
+location,"Sao Paulo, Brazil · Sao Paulo, Brazil · remote",1
+location,"Seoul, South Korea · Seoul, South Korea · Kuala Lumpur · hybrid",1
+location,Montreal · Montreal · hybrid,9
+location,Canada · Canada · Remote USA · remote,3
+location,CIS · CIS · remote,1
+location,Baku · Baku · remote,3
+location,"Berlin, Germany · Berlin, Germany · remote",4
+location,Shanghai · Shanghai · Beijing · hybrid,1
+location,Montreal · Montreal · remote,8
+location,Remote USA · Remote USA · Canada · remote,1
+location,Montreal · Montreal · Canada · Serbia · remote,2
+location,"Berlin, Germany · Berlin, Germany · Baku · Canada · remote",1
+location,"Remote · Remote · Canada · Kuala Lumpur · Baku · Barcelona · Berlin, Germany · Tokyo · Sydney, Australia · Seoul, South Korea · Poland · Netherlands · Cyprus · Lisbon · London, United Kingdom · remote",1
+location,"Seoul, South Korea · Seoul, South Korea · Tokyo · remote",1
+location,Cyprus · Cyprus · remote,1
+location,Kuala Lumpur · Kuala Lumpur · Vladivostok · onsite,1
+location,Russia · Russia · Moscow · Perm · remote,2
+location,Russia · Russia · hybrid,2
+location,"Remote USA · Remote USA · Raleigh, United States · remote",1
+location,Russia · Russia · remote,2
+location,Perm · Perm · Baku · Serbia · onsite,1
+location,Kuala Lumpur · Kuala Lumpur · remote,1
+location,"Berlin, Germany · Berlin, Germany · Iberia, Spain · Lisbon · Istanbul · Serbia · Barcelona · London, United Kingdom · remote",1
+location,Baku · Baku · Serbia · Canada · onsite,1
+location,Montreal · Montreal · Canada · Baku · remote,1
+location,Tokyo · Tokyo · Kuala Lumpur · remote,1
+location,Russia · Russia · Perm · Moscow · remote,1
+location,Canada · Canada · Serbia · remote,1
+location,"Iberia, Spain · Iberia, Spain · Lisbon · Montreal · remote",1
+location,Perm · Perm · Moscow · hybrid,1
+location,British Columbia · British Columbia · remote,1
+location,Istanbul · Istanbul · onsite,4
+location,Istanbul · OnSite,15
+location,"Helsinki, Finland",2
+location,Berlin,3
+location,"Berlin, Germany · Berlin, Germany · hybrid",3
+location,"København, Capital Region of Denmark, Denmark",1
+location,Montreal,1
+location,Montréal,2
+location,Los Angeles · Remote,2
+location,Los Angeles · Hybrid,2
+location,Singapore · OnSite,5
+location,Tokyo,5
+location,Los Angeles · OnSite,1
+location,Los Angeles · Others / Remote,1
+location,Others / Remote,1
+location,Mountain View · OnSite,1
+location,Singapore · Hybrid,3
+location,Seoul · OnSite,1
+location,Mountain View,1
+location,Quebec · Quebec · onsite,11
+location,Any/Tous les studios · Any/Tous les studios · onsite,23
+location,Dublin · Dublin · onsite,4
+location,Gent · Gent · onsite,2
+location,Guildford · Guildford · onsite,8
+location,Barcelona · Barcelona · Warsaw · onsite,1
+location,Barcelona · Barcelona · onsite,4
+location,Warsaw · Warsaw · onsite,10
+location,"Finland, Helsinki",5
+location,"United States, Santa Monica, CA",10
+location,"United States, Remote",13
+location,"Japan, Tokyo",16
+location,"Japan, Fukuoka",1
+location,"Japan, Remote",1
+location,"Tokyo or Fukuoka, Japan",1
+location,"Montreal, QC · Montreal, QC · hybrid",13
+location,"Montréal, Quebec, Canada",11
+location,"San Mateo, California, United States",12
+location,"Burnaby, British Columbia, Canada",5
+location,"Chengdu, Sichuan, China",3
+location,"Tokyo, Chiyoda, Japan",1
+location,"Austin, Texas, United States",8
+location,"Lunenburg, Nova Scotia, Canada; Nova Scotia, Canada",1
+location,"Novato, California, United States",13
+location,"Los Angeles, California, United States; Novato, California, United States",3
+location,"Quebec, Canada",1
+location,"Los Angeles, California, United States",4
+location,"Seattle, Washington, United States",1
+location,"Brighton, England, United Kingdom",3
+location,"Brighton, England, United Kingdom; Brno, South Moravian, Czechia; Prague, Czech Republic",1
+location,"Budapest, Hungary",1
+location,"Prague, Czech Republic",1
+location,"Korea, Republic of, Seoul",1
+location,"United States, San Mateo, CA",52
+location,"Belgium, Zaventem",2
+location,"United States, San Diego, CA",26
+location,"United States, Aliso Viejo, CA",10
+location,"United Kingdom, London",30
+location,"United States, Austin, TX",4
+location,"Canada, Montreal, QC",2
+location,"United Kingdom, Bristol",4
+location,"Canada, Waterloo, ON",5
+location,"United States, Los Angeles, CA",5
+location,"Ireland, Dublin",9
+location,"Canada, Remote",4
+location,"Singapore, Singapore",1
+location,"Malaysia, Petaling Jaya",5
+location,"United Kingdom, Remote",1
+location,"Taiwan, Taipei City",1
+location,"Netherlands, Utrecht",1
+location,"Germany, Berlin",3
+location,"United States, Madison, WI",1
+location,"Australia, Adelaide",2
+location,"United Kingdom, Liverpool",1
+location,"San Francisco, CA",22
+location,"Los Angeles, CA",3
+location,New York City,6
+location,"Seattle, WA",13
+location,"Irvine, CA",6
+location,Remote/Flexible - United States,6
+location,Remote/Flexible,1
+location,Vancouver · Vancouver · onsite,10
+location,Los Angeles · Los Angeles · hybrid,1
+location,Vancouver · Vancouver · Los Angeles · hybrid,1
+location,Los Angeles · Los Angeles · onsite,2
+location,Vancouver · Vancouver · hybrid,1
+location,Hong Kong or Remote,1
+location,"San Jose, California or Remote",5
+location,Remote / Hybrid (Los Angeles-based preferred),1
+location,Hong Kong,27
+location,Japan,2
+location,"San Jose, California (On-site)",1
+location,"San Jose, California (Hybrid)",3
+location,Remote US,1
+location,Hong Kong ,1
+location,"San Jose, California",1
+location,"San Jose, California ",1
+location,Taipei,1
+location,"Barcelona, Spain",7
+location,"Barcelona, Spain; London, UK",2
+location,Anywhere · Anywhere · remote,6
+location,"Hybrid, Irvine, California, United States",1
+location,"Oak Brook, IL · Oak Brook, IL · onsite",4
+location,"Indianapolis, IN · Indianapolis, IN · onsite",3
+location,"Chicago, IL · Chicago, IL · onsite",3
+location,"San Francisco, CA · San Francisco, CA · onsite",2
+location,"Woodland Hills, CA · Woodland Hills, CA · onsite",2
+location,"Dallas, TX · Dallas, TX · onsite",2
+location,"Cerritos, CA · Cerritos, CA · onsite",1
+location,"Fort Worth, TX · Fort Worth, TX · onsite",1
+location,"Salt Lake City, UT · Salt Lake City, UT · onsite",1
+location,"Kirkland, WA · Kirkland, WA · onsite",1
+location,"Dublin, OH · Dublin, OH · onsite",2
+location,"San Diego, CA · San Diego, CA · onsite",1
+location,"Pittsburgh,PA · Pittsburgh,PA · onsite",1
+location,"Emeryville, CA · Emeryville, CA · onsite",1
+location,"Lone Tree, CO · Lone Tree, CO · onsite",1
+location,"St. Louis, MO · St. Louis, MO · onsite",1
+location,"San Ramon, CA · San Ramon, CA · onsite",2
+location,"Seattle, WA · Seattle, WA · onsite",2
+location,"Austin, TX · Austin, TX · onsite",1
+location,"Atlanta, GA · Atlanta, GA · onsite",2
+location,"Las Vegas, NV · Las Vegas, NV · onsite",1
+location,New York City · OnSite,4
+location,"New York City · Geneva · London · Paris, France · OnSite",1
+location,New York City · London · OnSite,1
+location,New York City · Zurich · Geneva · OnSite,1
+location,"London, UK",7
+location,London · London · Tel Aviv · Barcelona · remote,1
+location,Seoul · Seoul · Tokyo · remote,1
+location,Europe · Remote,5
+location,Remote · Remote,8
+location,Lithuania · Remote,2
+location,Remote · Hybrid,1
+location,"Lithuania · Vilnius, Remote · Remote",1
+location,Kaunas · OnSite,4
+location,Vilnius · Kaunas,1
+location,"Kaunas, Remote · Hybrid",1
+location,Remote · Europe · Remote,1
+location,"Vilnius, Remote · Remote",1
+location,"Singapore, Singapore · Singapore, Singapore · hybrid",4
+location,"Amsterdam, Netherlands · Amsterdam, Netherlands · onsite",1
+location,"Manila, Philippines · Manila, Philippines · hybrid",2
+location,"Bangkok, Thailand · Bangkok, Thailand · hybrid",5
+location,"Jakarta, Indonesia · Jakarta, Indonesia · hybrid",1
+location,"Amsterdam, Netherlands · Amsterdam, Netherlands · hybrid",4
+location,"Bangkok, Thailand · Bangkok, Thailand · onsite",1
+location,"Shanghai, China · Shanghai, China · hybrid",2
+location,"Kuala Lumpur, Malaysia · Kuala Lumpur, Malaysia · hybrid",2
+location,Berlin · Hybrid,1
+location,"London, UK; Remote, UK",1
+location,"Riyadh, Saudi Arabia",3
+location,"Kuala Lumpur, Malaysia",5
+location,"Columbus, United States",2
+location,Europe,2
+location,"London, United Kingdom",2
+location,Remote (Global),1
+location,"London, United Kingdom; Poland; Sweden",2
+location,"Europe; London, United Kingdom",1
+location,"Katowice, Poland; Poland",1
+location,"Cologne, Germany",1
+location,Cyprus · Georgia · Kazakhstan · Poland · Serbia · Remote,1
+location,Paris · Île-de-France · France,4
+location,Paris · Île-de-France · France · Spain · Turkey · United Kingdom · Remote,2
+location,Cyprus · Paris · Île-de-France · France · Poland · Serbia · Spain · United Kingdom · Remote,1
+location,France · Turkey · Remote,1
+location,Remote job · Remote or Leuven · Hybrid,2
+location,"Remote job · Leuven, 3010 (3) · Remote",1
+location,"Remote job · Leuven, 3010 · Remote",1
+location,Copenhagen · Denmark · onsite,1
+location,fully,1
+location,Copenhagen · Denmark · hybrid,3
+geography,unknown,350
+geography,restricted,786
+geography,conditional,95
+geography,regional,42
+geography,remote unconfirmed,120
+language,Han,26
+language,English,1331
+language,German,3
+language,Russian (likely),1
+language,Japanese,27
+language,Korean,1
+language,French,4
+publication,2026-10-15,21
+publication,2026-11-10,11
+publication,2026-11-11,19
+publication,2026-11-06,11
+publication,2026-11-18,15
+publication,2026-10-19,9
+publication,2026-07-14,2
+publication,2026-12-10,6
+publication,2026-10-14,6
+publication,2026-12-01,7
+publication,2026-12-02,21
+publication,2026-12-14,15
+publication,2026-11-05,13
+publication,2025-07-25,2
+publication,2026-05-19,2
+publication,2026-12-08,14
+publication,2026-12-09,9
+publication,2026-11-03,14
+publication,2026-11-16,10
+publication,2026-04-29,1
+publication,2026-10-05,7
+publication,2026-11-04,19
+publication,2026-10-09,12
+publication,2026-09-30,6
+publication,2026-10-30,7
+publication,2026-07-16,2
+publication,2024-08-23,1
+publication,2026-09-09,7
+publication,2026-10-20,22
+publication,2026-11-30,10
+publication,2025-12-10,1
+publication,2026-07-24,1
+publication,2026-04-14,1
+publication,2026-11-13,7
+publication,2026-05-28,2
+publication,2026-10-21,14
+publication,2025-10-13,1
+publication,2026-04-09,2
+publication,2026-07-20,1
+publication,2026-11-24,13
+publication,2026-12-11,28
+publication,2026-11-26,7
+publication,2026-10-12,4
+publication,2026-12-04,18
+publication,2026-07-28,6
+publication,2026-09-15,11
+publication,2026-12-03,9
+publication,2026-08-19,8
+publication,2026-05-06,3
+publication,2026-07-07,6
+publication,2026-08-06,3
+publication,2026-10-23,8
+publication,2026-09-02,4
+publication,2026-02-04,1
+publication,2026-10-26,10
+publication,2026-11-19,7
+publication,2026-08-21,2
+publication,2026-10-27,9
+publication,2026-08-10,1
+publication,2026-08-27,4
+publication,2026-11-12,11
+publication,2026-11-17,7
+publication,2026-09-10,9
+publication,2026-08-25,5
+publication,2026-05-12,1
+publication,2026-09-14,9
+publication,2026-02-24,1
+publication,2026-12-15,3
+publication,2026-09-25,10
+publication,2026-09-29,13
+publication,2026-10-29,8
+publication,2026-11-09,10
+publication,2026-08-26,3
+publication,2026-09-28,9
+publication,2026-10-16,12
+publication,2026-08-03,4
+publication,2026-11-02,5
+publication,2026-08-14,3
+publication,2025-09-24,1
+publication,2025-12-08,3
+publication,2026-11-23,7
+publication,2026-04-08,2
+publication,2026-09-01,3
+publication,2026-03-20,3
+publication,2026-03-05,2
+publication,2026-07-15,5
+publication,2026-10-28,8
+publication,2026-07-06,4
+publication,2026-07-10,1
+publication,2026-06-23,5
+publication,2026-08-28,3
+publication,2025-06-27,2
+publication,2026-06-02,2
+publication,2026-09-04,4
+publication,2026-05-15,2
+publication,2026-06-22,2
+publication,2022-09-27,1
+publication,2026-07-31,3
+publication,2026-09-24,6
+publication,2026-03-18,1
+publication,2025-09-18,1
+publication,2026-08-20,7
+publication,2026-10-08,13
+publication,2026-08-05,6
+publication,2026-03-12,1
+publication,2026-11-25,10
+publication,2026-09-21,4
+publication,2026-01-14,2
+publication,2026-05-13,1
+publication,2025-10-15,1
+publication,2026-09-19,1
+publication,2026-03-03,3
+publication,2026-06-29,2
+publication,2026-05-08,3
+publication,2026-10-13,7
+publication,2026-04-03,1
+publication,2026-03-23,1
+publication,2026-09-18,3
+publication,2026-10-06,6
+publication,2026-11-27,7
+publication,2026-10-22,18
+publication,2026-12-07,12
+publication,2026-09-23,5
+publication,2026-05-05,1
+publication,2026-08-04,1
+publication,2026-08-12,1
+publication,2026-02-26,1
+publication,2026-08-24,4
+publication,2026-06-10,1
+publication,2026-04-01,2
+publication,2026-06-04,2
+publication,2026-06-26,1
+publication,2026-10-24,2
+publication,2026-04-27,3
+publication,2026-07-21,3
+publication,2026-09-08,1
+publication,2026-03-30,1
+publication,2026-11-20,4
+publication,2025-12-12,2
+publication,2026-05-20,1
+publication,2025-10-24,1
+publication,2026-03-25,2
+publication,2026-12-06,1
+publication,2026-08-13,5
+publication,2026-04-23,1
+publication,2026-03-11,4
+publication,2026-03-04,1
+publication,2026-06-18,1
+publication,2026-05-07,1
+publication,2026-07-02,2
+publication,2025-11-03,1
+publication,2026-09-22,8
+publication,2026-08-01,1
+publication,2026-01-16,1
+publication,2026-06-24,2
+publication,2026-11-14,5
+publication,2026-10-02,3
+publication,2025-10-10,1
+publication,2026-01-23,1
+publication,2026-10-01,4
+publication,2026-04-13,1
+publication,2026-10-31,1
+publication,2025-12-18,1
+publication,unknown,389
+publication,2020-11-11,1
+publication,2024-08-29,1
+publication,2024-10-02,1
+publication,2021-07-14,1
+publication,2025-09-22,2
+publication,2026-01-13,2
+publication,2021-08-14,1
+publication,2022-02-11,1
+publication,2022-09-29,1
+publication,2024-11-28,2
+publication,2024-12-12,1
+publication,2025-10-07,1
+publication,2020-12-22,1
+publication,2024-06-03,1
+publication,2025-06-30,1
+publication,2025-10-06,2
+publication,2025-12-29,1
+publication,2022-04-29,1
+publication,2025-03-17,1
+publication,2025-03-26,1
+publication,2025-03-15,4
+publication,2026-06-01,2
+publication,2026-03-26,2
+publication,2025-10-03,1
+publication,2024-04-09,1
+publication,2026-08-18,1
+publication,2025-04-30,2
+publication,2026-09-17,4
+publication,2025-07-15,3
+publication,2025-12-02,1
+publication,2025-10-09,1
+publication,2025-05-30,1
+publication,2026-06-03,1
+publication,2025-07-14,2
+publication,2025-06-18,1
+publication,2025-08-12,1
+publication,2025-10-08,1
+publication,2025-07-28,3
+publication,2026-12-12,2
+publication,2026-03-24,1
+publication,2026-07-29,2
+publication,2026-06-05,2
+publication,2026-04-30,1
+publication,2025-12-19,1
+publication,2026-12-05,1
+publication,2026-03-13,1
+publication,2025-05-15,1
+publication,2026-06-09,2
+publication,2026-07-23,1
+publication,2026-02-20,1
+publication,2026-07-09,1
+publication,2026-06-19,2
+publication,2026-09-16,2
+publication,2026-10-03,1
+publication,2026-01-08,2
+publication,2026-01-22,2
+publication,2026-09-11,9
+publication,2026-04-07,1
+publication,2026-04-20,2
+publication,2026-07-13,1
+publication,2026-10-07,3
+publication,2026-09-03,1
+publication,2026-09-12,1
+publication,2026-07-17,1
+publication,2026-05-14,1
+publication,2023-12-20,1
+publication,2026-06-12,1
+publication,2026-02-11,1
+publication,2026-08-11,1
+publication,2026-06-25,1
+publication,2025-11-14,1
+publication,2024-07-12,1
+publication,2026-03-10,1
+publication,2026-08-31,1
+publication,2026-08-17,1
+publication,2026-11-22,1
+publication,2026-03-02,1
+publication,2026-07-30,1
+publication,2026-05-17,1
+publication,2026-09-13,1
+publication,2026-01-26,1
+publication,2026-02-18,1
+publication,2026-10-04,1
+publication,2026-02-19,1
+publication,2026-06-30,1
+publication,2023-03-30,1
+discovery,2026-12-15,1393
+contradictory,False,1385
+contradictory,True,8
+remote mention,False,1109
+remote mention,True,284

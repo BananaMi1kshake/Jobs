@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "batch_id": "00000000-0000-4000-8000-000000000001",
+  "profile_id": 1,
+  "profile_hash": "a27692d8a1fbb4e429cadf9a6e36058646682c6deb32a0c6d4b3d47feb6df8fc",
+  "assessments": [
+    {
+      "vacancy_id": 1,
+      "vacancy_hash": "ca9dd4b7498732996bd9fd2d404839a47a6833555c0862080b6a0b03f8d2b768",
+      "score": 0,
+      "eligibility": "unknown",
+      "evidence": [
+        "Remote"
+      ],
+      "mandatory": [],
+      "desirable": [],
+      "strengths": [],
+      "gaps": [],
+      "conflicts": [],
+      "possible_igaming": false,
+      "recommendation": "Insufficient evidence",
+      "cv": "unknown"
+    }
+  ]
+}

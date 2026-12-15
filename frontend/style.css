@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font: 15px system-ui;
+  color: #17263c;
+  background: #f4f6fa;
+}
+main {
+  max-width: 1400px;
+  margin: auto;
+  padding: 24px 4%;
+}
+header,
+aside,
+nav {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+header {
+  justify-content: space-between;
+  border-bottom: 1px solid #d6dde7;
+  padding-bottom: 18px;
+  font-size: 21px;
+}
+span,
+a,
+summary {
+  color: #00675e;
+}
+h1 {
+  font-size: 26px;
+  margin-top: 32px;
+}
+section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+article,
+.scroll,
+input,
+select,
+button {
+  background: white;
+  border: 1px solid #dce2ec;
+  border-radius: 9px;
+  padding: 11px;
+  font: inherit;
+  color: inherit;
+}
+article {
+  padding: 18px;
+  color: #53617a;
+}
+b {
+  display: block;
+  font-size: 24px;
+  color: #13253a;
+  margin-top: 7px;
+}
+article:last-child b {
+  font-size: 16px;
+}
+nav {
+  margin: 30px 0 16px;
+}
+button,
+summary {
+  cursor: pointer;
+}
+button[aria-pressed="true"],
+button:hover {
+  background: #125b56;
+  color: white;
+}
+aside {
+  margin-bottom: 14px;
+}
+.scroll {
+  overflow: auto;
+  padding: 0;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+  font-size: 14px;
+}
+th,
+td {
+  padding: 15px;
+  border-bottom: 1px solid #ebeff5;
+}
+th {
+  white-space: nowrap;
+  background: #e9eef5;
+}
+td {
+  min-width: 74px;
+  max-width: 340px;
+  overflow-wrap: anywhere;
+}
+p {
+  text-align: center;
+  padding: 32px;
+}
+.error,
+[role="alert"] {
+  color: #ab3030;
+}
+h2 {
+  font-size: 18px;
+}
+@media (max-width: 760px) {
+  section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  article {
+    padding: 10px;
+  }
+  input {
+    width: 100%;
+  }
+  button {
+    font-size: 14px;
+    padding: 9px;
+  }
+}
+.tools {
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 10px;
+}
+.tools details,
+form {
+  margin: 8px 0;
+}
+form label,
+textarea {
+  display: block;
+  margin: 5px 0;
+}
+textarea,
+pre,
+form input,
+form select {
+  max-width: 100%;
+}
+textarea {
+  width: 100%;
+  font: inherit;
+  padding: 7px;
+  border: 1px solid #bac9cd;
+  border-radius: 5px;
+}
+pre,
+output {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 360px;
+  overflow: auto;
+  display: block;
+}
+input[type="checkbox"] {
+  width: auto;
+}
+input[type="number"] {
+  width: 80px;
+}
+td:nth-child(2) {
+  min-width: 225px;
+}

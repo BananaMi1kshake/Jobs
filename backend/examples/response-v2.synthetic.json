@@ -1,0 +1,34 @@
+{
+  "schema_version": "2",
+  "batch_id": "43529deb-0c71-437d-98c8-dd083a8d62db",
+  "profile_id": 1,
+  "profile_hash": "eda8b8d0a99fccfb5b42a6c7c6c18bf267b6fe436f07bdc5c7c0dcb83b40dd75",
+  "assessments": [
+    {
+      "vacancy_id": 1,
+      "vacancy_hash": "cd41b6014f3d1a8888ec9b75f0222d557595ce7021869781b1e5e7ed26295200",
+      "score": 45,
+      "category": "Synthetic example",
+      "eligibility": "remote unconfirmed",
+      "evidence": [
+        "Remote"
+      ],
+      "mandatory": [],
+      "desirable": [],
+      "strengths": [],
+      "gaps": [],
+      "conflicts": [],
+      "possible_igaming": false,
+      "recommendation": "Synthetic test only",
+      "cv": "unknown",
+      "confidence": "low",
+      "uncertainty": [
+        "Residency unknown"
+      ],
+      "corrections": [],
+      "audit": "correct",
+      "inference": []
+    }
+  ],
+  "synthetic": true
+}

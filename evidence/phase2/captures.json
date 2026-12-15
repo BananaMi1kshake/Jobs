@@ -1,0 +1,177 @@
+[
+  {
+    "name": "ZeptoLab",
+    "source": "workable",
+    "endpoint": "https://apply.workable.com/api/v1/widget/accounts/zeptolab?details=true",
+    "received": "2026-12-15T07:28:59.605767+00:00",
+    "sha256": "458f486d85b3dcb29d676b51ea6a34139ce6f61ac45333574caa5fe3eb80c923",
+    "count": 1,
+    "roles": [
+      {
+        "id": "4BB602E1A6",
+        "url": "https://apply.workable.com/j/4BB602E1A6",
+        "title": "Open application",
+        "hash": "1646d7ca2008e19a7e197feb917c0fd3b5589ada4633e9d0430f17b03cae65f9"
+      }
+    ]
+  },
+  {
+    "name": "Homa",
+    "source": "workable",
+    "endpoint": "https://apply.workable.com/api/v1/widget/accounts/homa-games?details=true",
+    "received": "2026-12-15T07:29:22.859133+00:00",
+    "sha256": "4f7cf6b6dc5975365f1af6f085f988f677252dadcc70300221f991117ab211d8",
+    "count": 8,
+    "roles": [
+      {
+        "id": "4959AB03BD",
+        "url": "https://apply.workable.com/j/4959AB03BD",
+        "title": "Associate Team Lead Growth",
+        "hash": "9c26d7ed812be3f040fd7e87b3b080313de705d5a18b61879da2b8849af63e28"
+      },
+      {
+        "id": "8E9D124996",
+        "url": "https://apply.workable.com/j/8E9D124996",
+        "title": "Director of Product",
+        "hash": "483d245518651b2b56e5673d18fd6cf77402440b5d917ce70e32a6f00f7012fc"
+      },
+      {
+        "id": "4C002B4690",
+        "url": "https://apply.workable.com/j/4C002B4690",
+        "title": "Lead Economy Designer - RPG",
+        "hash": "2347bdf024ae1c2d69d831e191a3dba0d7043b4e568c2c50569575c8700bd392"
+      },
+      {
+        "id": "1FB4EAD7A6",
+        "url": "https://apply.workable.com/j/1FB4EAD7A6",
+        "title": "Lead Product Manager",
+        "hash": "1dad77720728bd3073949a129546c664dddc8e6ca87a59320d90ae3c59164d61"
+      },
+      {
+        "id": "5FD003C143",
+        "url": "https://apply.workable.com/j/5FD003C143",
+        "title": "Level Design - Puzzle (Turkish Speaker)",
+        "hash": "607d1aea092ad55dc7efe492896c3dbd3c0cbf46300aa9b4d0de9c0ba95239ab"
+      },
+      {
+        "id": "8FDD4C25D9",
+        "url": "https://apply.workable.com/j/8FDD4C25D9",
+        "title": "Strategic Project Manager",
+        "hash": "b89c0aecfc31623b27d82b29cd2bec41dac0278318aeb24135830fa13b2d65ef"
+      },
+      {
+        "id": "2FBBFD7D2E",
+        "url": "https://apply.workable.com/j/2FBBFD7D2E",
+        "title": "Strategic Project Manager - Growth",
+        "hash": "8c78ba4f24e81604a34567417b7ae79c9bc1c9b7a8634f301ea6ac5bc156b2c7"
+      },
+      {
+        "id": "C1D310D8DB",
+        "url": "https://apply.workable.com/j/C1D310D8DB",
+        "title": "Strategic Project Manager Intern",
+        "hash": "11bdd255a83a90f5d1a9445632baeb6c8f2f0c1e34e5bf9dd9474f59c33701bb"
+      }
+    ]
+  },
+  {
+    "name": "CrazyGames",
+    "source": "recruitee",
+    "endpoint": "https://crazygames.recruitee.com/api/offers/",
+    "received": "2026-12-15T07:29:05.591060+00:00",
+    "sha256": "e6cee94ff815f28ef45b6c38f41fabfe480bf9074e88c134ead3f5152c778729",
+    "count": 4,
+    "roles": [
+      {
+        "id": "2868229",
+        "url": "https://jobs.crazygames.com/o/product-manager-monetization-1",
+        "title": "Product Manager Monetization",
+        "hash": "d1a86fdeb1caf38bd04c99f99de536c9e59157f40aa032e3630ebd9168e641a0"
+      },
+      {
+        "id": "2868168",
+        "url": "https://jobs.crazygames.com/o/product-manager-game-discovery",
+        "title": "Product Manager Game Discovery",
+        "hash": "2dfd72089e768c2b411fae4608e468d3c0610f2b0cc48d99742b0c993392c86b"
+      },
+      {
+        "id": "2858961",
+        "url": "https://jobs.crazygames.com/o/remote-social-media-content-manager",
+        "title": "[REMOTE] Social Media & Content Manager",
+        "hash": "7457b7b42db535a3c00dc3fbf2f510339442955f7d2b26bf47d2c5b99980fdce"
+      },
+      {
+        "id": "2858825",
+        "url": "https://jobs.crazygames.com/o/remote-lifecycle-crm-marketing-manager",
+        "title": "[REMOTE] Lifecycle & CRM Marketing Manager",
+        "hash": "5662f19d615f32ba4a7caee8ff288416a8d637f9356a208e94ce3802835eebc5"
+      }
+    ]
+  },
+  {
+    "name": "Madbox",
+    "source": "teamtailor",
+    "endpoint": "https://careers.madbox.io/jobs.rss",
+    "received": "2026-12-15T07:29:06.466721+00:00",
+    "sha256": "19941b866de0d8a70b932228e89a543298d096183f5d921a67bfb2fe8d21db8d",
+    "count": 0,
+    "roles": []
+  },
+  {
+    "name": "Arrowhead Game Studios",
+    "source": "teamtailor",
+    "endpoint": "https://jobs.arrowheadgamestudios.com/jobs.rss",
+    "received": "2026-12-15T07:29:27.138146+00:00",
+    "sha256": "8d1d97ca2182a0a466569de2dffa2820c2e8f7d6404aebf3ec6595445804a679",
+    "count": 0,
+    "roles": []
+  },
+  {
+    "name": "TapNation",
+    "source": "teamtailor",
+    "endpoint": "https://careers.tap-nation.io/jobs.rss",
+    "received": "2026-12-15T07:29:25.974413+00:00",
+    "sha256": "50aaec88bea8d37113e9df1492e1405232753d3c3a9240f64f2bac66157ffacd",
+    "count": 0,
+    "roles": []
+  },
+  {
+    "name": "SYBO",
+    "source": "teamtailor",
+    "endpoint": "https://sybo.teamtailor.com/jobs.rss",
+    "received": "2026-12-15T07:29:24.706018+00:00",
+    "sha256": "1c4a84391d7248e9efacb52f62f21f9911f4c0fdb08721111008a1e8353b8f0a",
+    "count": 5,
+    "roles": [
+      {
+        "id": "88c75b8c-9809-4be5-a53f-c4ccfcb4f6c2",
+        "url": "https://sybo.teamtailor.com/jobs/8841622-social-media-coordinator-consultant",
+        "title": "Social Media Coordinator (Consultant)",
+        "hash": "e712e91510c95d96f6696b6d04c67caa0e4c295ad00391874b95a9b9271601a4"
+      },
+      {
+        "id": "7b6b566f-386d-4af9-93d5-8a562014afde",
+        "url": "https://sybo.teamtailor.com/jobs/8813641-senior-game-designer-subway-surfers-contractor-6-months",
+        "title": "Senior Game Designer - Subway Surfers (Contractor - 6 Months)",
+        "hash": "07a26f529494e95a100edab2bb2409e9f2c09bcb6b53a76307bfef388fb34c1e"
+      },
+      {
+        "id": "afcad214-4f13-4e25-918f-a946977c1560",
+        "url": "https://sybo.teamtailor.com/jobs/8813540-senior-game-designer-subway-surfers",
+        "title": "Senior Game Designer (Subway Surfers)",
+        "hash": "36184e977cc51d7f7be30d44dd60a27dd42a9afb88f15290f5ac5a4eb546829f"
+      },
+      {
+        "id": "4b9ec5cc-497c-4771-be64-e0baf8956369",
+        "url": "https://sybo.teamtailor.com/jobs/8787002-qa-lead-subway-surfers",
+        "title": "QA Lead (Subway Surfers)",
+        "hash": "dc8563421bcb3e8298433677a43df51e42910b3cec8066b15cb769a35fa13166"
+      },
+      {
+        "id": "9acde411-b1f7-4e7e-979f-a457ac2d6428",
+        "url": "https://sybo.teamtailor.com/jobs/7950751-ui-ux-designer-mid-senior",
+        "title": "UI/UX Designer (Mid/Senior)",
+        "hash": "8e713c26e64a5fc0d60b1ad32b55b5b96209279524e44a5eadc1e05ed2ae1a5e"
+      }
+    ]
+  }
+]

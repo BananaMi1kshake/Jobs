@@ -1,0 +1,27 @@
+group,value,Registered,ATS identified,Verified identifiers,Enabled,Connected,Leads,Unsupported,Network blocked,Invalid / unavailable,Empty feeds,Active feeds,Mixed businesses
+source,ashby,15,15,15,9,15,0,0,0,0,4,11,6
+source,greenhouse,28,28,26,22,26,0,0,0,2,0,26,4
+source,jobvite,1,1,0,0,0,0,1,0,0,0,0,1
+source,lever,14,14,12,10,12,0,0,0,2,0,12,3
+source,lever_eu,2,2,2,2,2,0,0,0,0,0,2,0
+source,myworkdayjobs,5,5,0,0,0,0,5,0,0,0,0,3
+source,recruitee,2,2,0,0,0,0,2,0,0,0,0,0
+source,smartrecruiters,2,2,0,0,0,0,2,0,0,0,0,0
+source,teamtailor,9,9,0,0,0,0,9,0,0,0,0,0
+source,unknown,198,0,0,0,0,198,0,0,0,0,0,14
+source,workable,8,8,0,0,0,0,8,0,0,0,0,0
+industries,Browser,11,3,2,2,2,8,1,0,0,1,1,0
+industries,Ecosystem,15,6,4,4,4,9,2,0,0,0,4,0
+industries,External services,27,3,0,0,0,24,3,0,0,0,0,0
+industries,Game technology,20,7,5,5,5,13,2,0,0,0,5,0
+industries,Mixed - Mobile,4,1,1,0,1,3,0,0,0,0,1,4
+industries,Mixed - Publishing,1,0,0,0,0,1,0,0,0,0,0,1
+industries,Mixed - blockchain games,3,2,2,0,2,1,0,0,0,0,2,3
+industries,Mixed - communication,1,1,1,0,1,0,0,0,0,0,1,1
+industries,Mixed - moderation technology,1,1,1,0,1,0,0,0,0,1,0,1
+industries,Mixed - social casino,1,0,0,0,0,1,0,0,0,0,0,1
+industries,Mixed - technology,10,3,3,0,3,7,0,0,0,0,3,10
+industries,Mixed - technology and entertainment,10,9,4,0,4,1,4,0,1,0,4,10
+industries,Mobile,58,22,15,15,15,36,6,0,1,1,14,0
+industries,PC and console,97,22,15,15,15,75,5,0,2,1,14,0
+industries,Publishing,25,6,2,2,2,19,4,0,0,0,2,0

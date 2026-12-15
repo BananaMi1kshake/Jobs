@@ -1,0 +1,16 @@
+{
+  "backup_sha256": "eea685274fa8dcbc316a764a7961d0214630066bf03ae8d360a9bfb090d557f7",
+  "integrity": "ok",
+  "foreign_key_errors": [],
+  "missing_or_changed": {
+    "applications": 0,
+    "employers": 0,
+    "profiles": 0,
+    "vacancies": 0,
+    "source_checks": 0,
+    "results": 0,
+    "runs": 0,
+    "analyses": 0
+  },
+  "distinct_apply": 1437
+}

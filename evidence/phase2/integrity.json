@@ -1,0 +1,50 @@
+{
+  "vacancies": {
+    "before": 1375,
+    "after": 1393,
+    "missing_ids": 0
+  },
+  "employers": {
+    "before": 284,
+    "after": 802,
+    "missing_ids": 0
+  },
+  "applications": {
+    "before": 0,
+    "after": 0,
+    "missing_ids": 0
+  },
+  "profiles": {
+    "before": 1,
+    "after": 1,
+    "missing_ids": 0
+  },
+  "analyses": {
+    "before": 0,
+    "after": 0,
+    "missing_ids": 0
+  },
+  "runs": {
+    "before": 7,
+    "after": 8,
+    "missing_ids": 0
+  },
+  "results": {
+    "before": 180,
+    "after": 223,
+    "missing_ids": 0
+  },
+  "vacancy_changes": {
+    "discovery_changed": 0,
+    "hash_changed": 0,
+    "status_changed": 0,
+    "seen_changed": 0
+  },
+  "inventory": {
+    "rows": 1393,
+    "canonical_urls": 1393,
+    "application_urls": 1393,
+    "content_hashes": 1389,
+    "blank_descriptions": 0
+  }
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "system": "ashby",
+    "registered": 15,
+    "verified_ever": 15,
+    "connected": 6,
+    "enabled": 9,
+    "open": 99,
+    "attempted": 9,
+    "successes": 0,
+    "rate": 0.0
+  },
+  {
+    "system": "generic",
+    "registered": 6,
+    "verified_ever": 0,
+    "connected": 0,
+    "enabled": 0,
+    "open": 0,
+    "attempted": 0,
+    "successes": 0,
+    "rate": null
+  },
+  {
+    "system": "greenhouse",
+    "registered": 29,
+    "verified_ever": 26,
+    "connected": 4,
+    "enabled": 22,
+    "open": 887,
+    "attempted": 22,
+    "successes": 0,
+    "rate": 0.0
+  },
+  {
+    "system": "jobvite",
+    "registered": 1,
+    "verified_ever": 0,
+    "connected": 0,
+    "enabled": 0,
+    "open": 0,
+    "attempted": 0,
+    "successes": 0,
+    "rate": null
+  },
+  {
+    "system": "lever",
+    "registered": 14,
+    "verified_ever": 12,
+    "connected": 2,
+    "enabled": 10,
+    "open": 364,
+    "attempted": 10,
+    "successes": 0,
+    "rate": 0.0
+  },
+  {
+    "system": "lever_eu",
+    "registered": 2,
+    "verified_ever": 2,
+    "connected": 0,
+    "enabled": 2,
+    "open": 25,
+    "attempted": 2,
+    "successes": 0,
+    "rate": 0.0
+  },
+  {
+    "system": "myworkdayjobs",
+    "registered": 6,
+    "verified_ever": 0,
+    "connected": 0,
+    "enabled": 0,
+    "open": 0,
+    "attempted": 0,
+    "successes": 0,
+    "rate": null
+  },
+  {
+    "system": "recruitee",
+    "registered": 2,
+    "verified_ever": 1,
+    "connected": 0,
+    "enabled": 0,
+    "open": 4,
+    "attempted": 0,
+    "successes": 0,
+    "rate": null
+  },
+  {
+    "system": "smartrecruiters",
+    "registered": 3,
+    "verified_ever": 0,
+    "connected": 0,
+    "enabled": 0,
+    "open": 0,
+    "attempted": 0,
+    "successes": 0,
+    "rate": null
+  },
+  {
+    "system": "teamtailor",
+    "registered": 11,
+    "verified_ever": 4,
+    "connected": 0,
+    "enabled": 0,
+    "open": 5,
+    "attempted": 0,
+    "successes": 0,
+    "rate": null
+  },
+  {
+    "system": "unknown",
+    "registered": 704,
+    "verified_ever": 0,
+    "connected": 0,
+    "enabled": 0,
+    "open": 0,
+    "attempted": 0,
+    "successes": 0,
+    "rate": null
+  },
+  {
+    "system": "workable",
+    "registered": 9,
+    "verified_ever": 2,
+    "connected": 0,
+    "enabled": 0,
+    "open": 9,
+    "attempted": 0,
+    "successes": 0,
+    "rate": null
+  }
+]

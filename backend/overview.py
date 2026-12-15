@@ -98,7 +98,11 @@ def overview(db):
                 bool(
                     re.search(
                         r"\bremote\b|удал[её]н",
-                        v.location + " " + v.title + " " + v.description,
+                        (v.location or "")
+                        + " "
+                        + v.title
+                        + " "
+                        + (v.description or ""),
                         re.IGNORECASE,
                     )
                 )

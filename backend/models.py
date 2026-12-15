@@ -2,6 +2,7 @@ import hashlib
 import json
 import os
 from datetime import UTC, datetime
+from pathlib import Path
 
 from sqlalchemy import (
     JSON,
@@ -20,7 +21,16 @@ from sqlalchemy import Column as C
 from sqlalchemy.orm import declarative_base, sessionmaker
 
 Base = declarative_base()
-engine = create_engine(os.getenv("DATABASE_URL", "sqlite:///career.db"))
+
+
+def database_url():
+    home = os.getenv("GAMECAREER_HOME")
+    if home:
+        return "sqlite:///" + str(Path(home).expanduser().resolve() / "career.db")
+    return os.getenv("DATABASE_URL", "sqlite:///career.db")
+
+
+engine = create_engine(database_url())
 Session = sessionmaker(engine)
 
 

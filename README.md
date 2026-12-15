@@ -1,6 +1,8 @@
-# GameCareer • Phase 2.5
+# GameCareer • Phase 2.7
 
-Start with the [local guide](PHASE25.md), [manual analysis workflow](MANUAL.md) and [recovery and search report](evidence/phase25/README.md). HeadHunter automation stays off. The Phase 2 workflow below is for full historical verification and can generate many requests. Use the local guide for normal operation.
+**macOS:** [Download the installer](https://github.com/BananaMi1kshake/Jobs/releases/download/v2.7.0/GameCareer-macOS-2.7.0.zip), unzip it and double-click **Install GameCareer.command**. Open **GameCareer.app** for later launches. See the [Mac guide](MACOS.md) for restore, updates and the native verification checklist.
+
+For development use the [two-server guide](PHASE25.md), [manual analysis workflow](MANUAL.md) and [recovery and search report](evidence/phase25/README.md). HeadHunter automation stays off. The Phase 2 workflow below is for full historical verification and can generate many requests. Use the local guide for normal operation.
 
 Local vacancy collection for international gaming industry job searches. Python 3.12, FastAPI, SQLAlchemy, SQLite, Alembic, HTTPX and Beautiful Soup power the backend. React, TypeScript and Vite provide an editable local dashboard. The public workflow needs no API keys, AI, paid services or hosting. The optional HeadHunter adapter requires registered access.
 

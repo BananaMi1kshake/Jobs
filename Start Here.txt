@@ -1,0 +1,44 @@
+GameCareer 2.7 • Mac quick start
+
+1. Unzip the package. Keep the folder together. No Git clone is needed.
+2. Double-click Install GameCareer.command. A Terminal window will guide you.
+   Internet access is needed for dependencies. If prompted, approve only the
+   tools you want to install. See the notes below for missing prerequisites.
+3. On a fresh install choose y for recovery, or press Return for an empty
+   database with the employer registry. To recover the private snapshot,
+   select GameCareer-1437.tar.gpg and then the separate recovery key text file.
+   You can also choose a previous career.db. Never paste a key into Terminal.
+4. Accept the launch prompt. Next time, open Finder, choose Go > Home,
+   open Applications and double-click GameCareer.app. Drag it to your Dock.
+
+The browser uses a private local service. The port may change after restart.
+Use the app to reopen it. Closing a tab leaves the service running.
+Keep the extracted folder for its double-click controls.
+
+• Backup GameCareer.command creates a private, unencrypted SQLite snapshot.
+• Restore GameCareer.command accepts that .db or the encrypted archive.
+  Replacing existing data requires typing RESTORE and creates a safety copy.
+• Stop GameCareer.command shuts down the verified local service.
+• Update GameCareer.command checks GitHub main and updates on request.
+• Open Data GameCareer.command and Open Logs GameCareer.command open Finder.
+
+Requirements
+Python 3.12 and Node.js 24 with npm are recommended. If Homebrew is already
+available the installer can install missing dependencies with your consent.
+Otherwise use python.org and nodejs.org, or install Homebrew from brew.sh,
+then rerun the installer. Encrypted recovery also needs GnuPG (gnupg.org).
+Git is needed only for updates. Apple's Command Line Tools include Git.
+
+Security
+This package and the locally compiled launcher are unsigned and not notarized.
+Review the source and verify the download before opening. If macOS blocks a
+trusted command or app, use System Settings > Privacy & Security > Open Anyway
+for that specific item if available. Do not disable Gatekeeper. On managed
+Macs ask the administrator if local policy blocks the launcher.
+
+Store the recovery key separately from the encrypted backup. Treat all files
+under ~/Library/Application Support/GameCareer/ as private. A new install
+does not include your original database. No jobs are collected automatically.
+
+Help and verification checklist
+https://github.com/BananaMi1kshake/Jobs/blob/main/MACOS.md

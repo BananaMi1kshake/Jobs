@@ -2,12 +2,15 @@ from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 from sqlalchemy import select
 
+from desktop import health
 from models import Employer, Result, Run, Session, Vacancy
 from overview import category, overview
+from release import VERSION
 from reports import summary
 from workspace import enrich, invalid, router
 
-app = FastAPI(title="GameCareer")
+app = FastAPI(title="GameCareer", version=VERSION)
+app.get("/api/health")(health)
 app.include_router(router)
 app.add_exception_handler(ValueError, invalid)
 

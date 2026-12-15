@@ -1,5 +1,7 @@
 # GameCareer on macOS
 
+For the installed macOS app, use the [Mac installer and guided Restore command](MACOS.md). The instructions below apply to a separate developer checkout.
+
 Use a private local account. The application has no login or multi-user isolation. Keep services on loopback. SQLite, backups, pasted descriptions, CVs and downloaded batches may be sensitive. Do not commit or publish them. The repository contains the code and dated reports. Live records stay in the local database.
 
 ## Setup and resume

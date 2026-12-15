@@ -1,5 +1,7 @@
 # Restore the private GameCareer snapshot on macOS
 
+For the installed macOS app, use the [Mac installer and guided Restore command](MACOS.md). The instructions below apply to a separate developer checkout.
+
 Download the encrypted archive and the separate recovery key from the private delivery. Keep the key in a password manager and the encrypted archive in a separate location. Neither belongs in Git. The database includes the profiles, vacancy history and source diagnostics.
 
 Use a **new clone** for recovery. This procedure keeps any existing project and database untouched. Stop if the clone or any check fails. Install GnuPG with `brew install gnupg` if needed. Assuming the two files are in Downloads, run the following in a terminal.

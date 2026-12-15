@@ -106,3 +106,6 @@ GameCareer-*.json
 !/evidence/repeat.json
 !/evidence/summary.csv
 !/evidence/verification.json
+
+# Reviewed public macOS distribution only
+!/downloads/GameCareer-macOS-2.7.0.zip

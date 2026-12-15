@@ -14,3 +14,5 @@ The test host was Linux with Python 3.12 and Node.js 24. No physical Mac was ava
 | Update and restore faults | Tests rejected an incorrect remote, a corrupt database, unexpected archive paths and an unverified service. Cancellation preserved the original. A failed staging operation restarted the prior service. A simulated failed code switch restored the prior database. |
 
 The archive contains runtime source inputs, public registries, dependency manifests, commands and documentation. A file and executable-bit check covered all 67 package files. Credentials, live databases, profiles, recovery keys, local environments, node_modules and generated reports are excluded. No live collection was necessary for this release.
+
+The isolated updater fetched the public main branch, compared the installed version, reused the unchanged build, verified a backup and restarted the local service. The test substituted the platform-specific app installation step. GitHub's separate uploads host rejected asset uploads with HTTP 401. The release instead links to the checked ZIP and SHA-256 file stored under downloads in the versioned repository.

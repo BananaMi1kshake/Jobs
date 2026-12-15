@@ -1,6 +1,6 @@
 # GameCareer for macOS · 2.7
 
-[Download the Mac installer ZIP](https://github.com/BananaMi1kshake/Jobs/releases/download/v2.7.0/GameCareer-macOS-2.7.0.zip) · [Release and checksum](https://github.com/BananaMi1kshake/Jobs/releases/tag/v2.7.0)
+[Download the Mac installer ZIP](https://raw.githubusercontent.com/BananaMi1kshake/Jobs/v2.7.0/downloads/GameCareer-macOS-2.7.0.zip) · [Release and checksum](https://github.com/BananaMi1kshake/Jobs/releases/tag/v2.7.0)
 
 1. Extract the ZIP. Keep its files together in a folder you control.
 2. Double-click **Install GameCareer.command**. Terminal shows progress and asks for any missing tools. No manual clone or administrator command is part of this installer.

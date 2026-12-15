@@ -1,6 +1,6 @@
 # GameCareer • Phase 2.7
 
-**macOS:** [Download the installer](https://github.com/BananaMi1kshake/Jobs/releases/download/v2.7.0/GameCareer-macOS-2.7.0.zip), unzip it and double-click **Install GameCareer.command**. Open **GameCareer.app** for later launches. See the [Mac guide](MACOS.md) for restore, updates and the native verification checklist.
+**macOS:** [Download the installer](https://raw.githubusercontent.com/BananaMi1kshake/Jobs/v2.7.0/downloads/GameCareer-macOS-2.7.0.zip), unzip it and double-click **Install GameCareer.command**. Open **GameCareer.app** for later launches. See the [Mac guide](MACOS.md) for restore, updates and the native verification checklist.
 
 For development use the [two-server guide](PHASE25.md), [manual analysis workflow](MANUAL.md) and [recovery and search report](evidence/phase25/README.md). HeadHunter automation stays off. The Phase 2 workflow below is for full historical verification and can generate many requests. Use the local guide for normal operation.
 
